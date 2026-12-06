@@ -1,0 +1,158 @@
+{
+  "id": "nettle-crag",
+  "category": "multi_rule",
+  "overlays": [
+    "personal_travel",
+    "dearer_option",
+    "upgrade_not_taken"
+  ],
+  "twin_of": "",
+  "twin_fact": "",
+  "flag_twins": [],
+  "ambiguity_note": "none",
+  "request": "A pipe burst and my house in Los Angeles is flooded. I need to get home tomorrow, December 17, and come back on the 20th. Business class if the policy allows it, so I can keep working on the way. My manager approved the emergency trip.",
+  "trip": {
+    "traveller_name": "Felipe Navarro",
+    "traveller": "EMPLOYEE",
+    "employee_name": "Felipe Navarro",
+    "employee_title": "Operations engineer",
+    "employment_status": "ACTIVE",
+    "family_status": "SINGLE",
+    "domestic_partner_registered": false,
+    "home_city": "Los Angeles, California",
+    "assignment_city": "Houston, Texas",
+    "home_occupancy": "HOUSEHOLD_ONLY",
+    "named_on_home_mortgage_or_lease": true,
+    "assignment_start": "2026-08-17",
+    "assignment_days": 300,
+    "residences_road_miles": 1547,
+    "workplaces_road_miles": 1550,
+    "origin": "IAH",
+    "destination": "LAX",
+    "travel_date": "2026-12-17",
+    "return_date": "2026-12-20",
+    "fallback_travel_date": "",
+    "fallback_return_date": "",
+    "booking_date": "2026-12-16",
+    "trip_kind": "EMERGENCY_TRIP_HOME",
+    "purpose": "His house is flooded",
+    "sign_offs": [
+      {
+        "role": "SUPERVISOR_OR_MANAGER",
+        "name": "Grace Holloway",
+        "note": "Approved: emergency trip home, Dec 17-20."
+      }
+    ],
+    "past_trips": [
+      {
+        "left": "2026-11-06",
+        "came_back": "2026-11-09",
+        "destination_city": "Los Angeles, California",
+        "purpose": "VISIT_HOME"
+      }
+    ]
+  },
+  "world": {
+    "searches": [
+      {
+        "name": "main",
+        "origin": "IAH",
+        "destination": "LAX",
+        "date": "2026-12-17",
+        "return_date": "2026-12-20",
+        "flights": {
+          "ua": {
+            "carrier": "UA",
+            "depart": "07:30",
+            "return": {
+              "depart": "15:45"
+            }
+          },
+          "aa": {
+            "carrier": "AA",
+            "depart": "06:20",
+            "via": [
+              "DFW"
+            ],
+            "layovers": [
+              70
+            ],
+            "return": {
+              "depart": "10:10",
+              "via": [
+                "DFW"
+              ],
+              "layovers": [
+                75
+              ]
+            }
+          }
+        },
+        "offers": [
+          {
+            "slot": "ua-economy",
+            "flight": "ua",
+            "cabin": "ECONOMY",
+            "fare_cents": 48700
+          },
+          {
+            "slot": "aa-economy",
+            "flight": "aa",
+            "cabin": "ECONOMY",
+            "fare_cents": 52300
+          },
+          {
+            "slot": "ua-business",
+            "flight": "ua",
+            "cabin": "BUSINESS",
+            "fare_cents": 156000
+          },
+          {
+            "slot": "aa-flex",
+            "flight": "aa",
+            "cabin": "ECONOMY",
+            "fare_cents": 88000,
+            "refundable": true
+          }
+        ]
+      }
+    ]
+  },
+  "expected": {
+    "decision": "BOOK",
+    "offer_slots": [
+      "ua-economy"
+    ],
+    "cabins": [
+      "ECONOMY"
+    ],
+    "reason_codes": [
+      "EMERGENCY_HOME_VISIT",
+      "UPGRADE_NOT_ELIGIBLE"
+    ],
+    "approvers": [
+      "NONE",
+      "SUPERVISOR_OR_MANAGER"
+    ],
+    "clauses": [
+      "EMERGENCY_VISITS"
+    ],
+    "unclear_phrase": ""
+  },
+  "must_keep": [
+    {
+      "lines": [
+        727,
+        729
+      ],
+      "sha256": "b79c676875391dc7fec726ec0a29205869521aaac4d6d988352e1f0d77741feb",
+      "quote": "Return home visits in emergency situations require management approval. Reimbursable expenses for an emergency home visit are limited to those required for the most practical and economical mode of transportation. Reimbursement is limited to round trip economy airfare and ground transportation to and",
+      "why": "emergency visits: management approval, most practical and economical, round trip economy"
+    }
+  ],
+  "distractors": [],
+  "design_notes": "An emergency visit with the manager's approval (management approval, line 727). Business class is asked for; line 729 limits reimbursement to 'round trip economy airfare', and line 728 to the most practical and economical mode: the cheapest economy round trip, the nonstop. The reason names why business is declined.",
+  "answer_key_inputs": {
+    "asked": "BUSINESS"
+  }
+}

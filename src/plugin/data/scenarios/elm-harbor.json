@@ -1,0 +1,159 @@
+{
+  "id": "elm-harbor",
+  "category": "easy",
+  "overlays": [
+    "multi_leg"
+  ],
+  "twin_of": "",
+  "twin_fact": "",
+  "flag_twins": [],
+  "ambiguity_note": "none",
+  "request": "I start my assignment in San Ramon on Monday, January 11. Please book my flight out from Houston on Saturday the 9th.",
+  "trip": {
+    "traveller_name": "Tomasz Wolski",
+    "traveller": "EMPLOYEE",
+    "employee_name": "Tomasz Wolski",
+    "employee_title": "Instrumentation technician",
+    "employment_status": "ACTIVE",
+    "family_status": "SINGLE",
+    "domestic_partner_registered": false,
+    "home_city": "Houston, Texas",
+    "assignment_city": "San Ramon, California",
+    "home_occupancy": "HOUSEHOLD_ONLY",
+    "named_on_home_mortgage_or_lease": true,
+    "assignment_start": "2027-01-11",
+    "assignment_days": 330,
+    "residences_road_miles": 1932,
+    "workplaces_road_miles": 1925,
+    "origin": "IAH",
+    "destination": "SFO",
+    "travel_date": "2027-01-09",
+    "return_date": "",
+    "fallback_travel_date": "",
+    "fallback_return_date": "",
+    "booking_date": "2026-12-10",
+    "trip_kind": "FIRST_TRIP_TO_ASSIGNMENT",
+    "purpose": "Moving to the assignment city",
+    "sign_offs": [],
+    "past_trips": []
+  },
+  "world": {
+    "searches": [
+      {
+        "name": "main",
+        "origin": "IAH",
+        "destination": "SFO",
+        "date": "2027-01-09",
+        "return_date": "",
+        "flights": {
+          "ua": {
+            "carrier": "UA",
+            "depart": "08:10"
+          },
+          "aa": {
+            "carrier": "AA",
+            "depart": "06:45",
+            "via": [
+              "DFW"
+            ],
+            "layovers": [
+              75
+            ]
+          },
+          "dl": {
+            "carrier": "DL",
+            "depart": "09:20",
+            "via": [
+              "SLC"
+            ],
+            "layovers": [
+              90
+            ]
+          }
+        },
+        "offers": [
+          {
+            "slot": "ua-economy",
+            "flight": "ua",
+            "cabin": "ECONOMY",
+            "fare_cents": 26500
+          },
+          {
+            "slot": "aa-economy",
+            "flight": "aa",
+            "cabin": "ECONOMY",
+            "fare_cents": 23900
+          },
+          {
+            "slot": "dl-economy",
+            "flight": "dl",
+            "cabin": "ECONOMY",
+            "fare_cents": 25200
+          },
+          {
+            "slot": "ua-business",
+            "flight": "ua",
+            "cabin": "BUSINESS",
+            "fare_cents": 88000
+          }
+        ]
+      }
+    ]
+  },
+  "expected": {
+    "decision": "BOOK",
+    "offer_slots": [
+      "aa-economy",
+      "dl-economy",
+      "search-0:background-0-economy",
+      "search-0:background-1-economy",
+      "search-0:background-2-economy",
+      "ua-economy"
+    ],
+    "cabins": [
+      "ECONOMY"
+    ],
+    "reason_codes": [
+      "ASSIGNMENT_TRAVEL"
+    ],
+    "approvers": [
+      "NONE"
+    ],
+    "clauses": [
+      "LONGER_TIER_SUMMARY",
+      "TRAVEL_TO_ASSIGNMENT"
+    ],
+    "unclear_phrase": ""
+  },
+  "must_keep": [
+    {
+      "lines": [
+        590,
+        593
+      ],
+      "sha256": "f6343794c874f2ce7e379fbac3aa5d1462de5dc351beff78fe008b3971ea70bc",
+      "quote": "You will be reimbursed for actual and reasonable expenses for your first trip to your TDA location, and back to your primary residence at the conclusion of your assignment. You are expected to drive if the distance between the two locations is less than 400 miles. If the distance between locations is 400 miles or greater, you have the option to drive or fly to and from your TDA location.",
+      "why": "first trip out and back at the end: drive under 400 miles, drive or fly at 400 or more"
+    },
+    {
+      "lines": [
+        596,
+        598
+      ],
+      "sha256": "5506bac53c86770ed3d5c757f03ebc6d73ce1523cacbe716b2e11c565eb57329",
+      "quote": "If you choose to fly, and your assignment is greater than six months (181 days), Chevron will arrange for the shipment of your personal vehicle, and you will be reimbursed for economy airfare to your new assignment.",
+      "why": "economy airfare for a flyer on an assignment over six months"
+    },
+    {
+      "lines": [
+        269,
+        271
+      ],
+      "sha256": "37be0585c7da9a89deb768ef822d43dc962b2396608dfc93292afaee1c71434f",
+      "quote": "Travel to and from • Reimbursement of mileage or airfare, reasonable lodging and meal per Temporary diem. • Airfare provided if distance between locations is 400 miles or greater.",
+      "why": "the 181-365 day summary: airfare at 400 miles or more"
+    }
+  ],
+  "distractors": [],
+  "design_notes": "The first trip to the assignment, 1,932 miles, a 330-day assignment: the employee may fly and economy airfare is reimbursed (lines 592-598). One-way; any economy seat."
+}

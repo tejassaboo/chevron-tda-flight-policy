@@ -1,0 +1,185 @@
+{
+  "id": "garnet-mesa",
+  "category": "boundary_twin",
+  "overlays": [
+    "multi_leg",
+    "outside_air_section"
+  ],
+  "twin_of": "hazel-bluff",
+  "twin_fact": "the residences, and the workplaces, 400 or 399 road miles apart",
+  "flag_twins": [],
+  "ambiguity_note": "none",
+  "request": "I'm starting a nine-month assignment in Covington on January 18. I'd rather fly than drive out there: please book me from Houston on Saturday, January 16.",
+  "trip": {
+    "traveller_name": "Corinne Labat",
+    "traveller": "EMPLOYEE",
+    "employee_name": "Corinne Labat",
+    "employee_title": "Pipeline integrity engineer",
+    "employment_status": "ACTIVE",
+    "family_status": "SINGLE",
+    "domestic_partner_registered": false,
+    "home_city": "Katy, Texas",
+    "assignment_city": "Covington, Louisiana",
+    "home_occupancy": "HOUSEHOLD_ONLY",
+    "named_on_home_mortgage_or_lease": true,
+    "assignment_start": "2027-01-18",
+    "assignment_days": 270,
+    "residences_road_miles": 400,
+    "workplaces_road_miles": 400,
+    "origin": "IAH",
+    "destination": "MSY",
+    "travel_date": "2027-01-16",
+    "return_date": "",
+    "fallback_travel_date": "",
+    "fallback_return_date": "",
+    "booking_date": "2026-12-11",
+    "trip_kind": "FIRST_TRIP_TO_ASSIGNMENT",
+    "purpose": "Moving to the assignment city",
+    "sign_offs": [],
+    "past_trips": []
+  },
+  "world": {
+    "searches": [
+      {
+        "name": "main",
+        "origin": "IAH",
+        "destination": "MSY",
+        "date": "2027-01-16",
+        "return_date": "",
+        "flights": {
+          "ua": {
+            "carrier": "UA",
+            "depart": "09:00"
+          },
+          "dl": {
+            "carrier": "DL",
+            "depart": "06:30",
+            "via": [
+              "ATL"
+            ],
+            "layovers": [
+              85
+            ]
+          },
+          "aa": {
+            "carrier": "AA",
+            "depart": "07:15",
+            "via": [
+              "DFW"
+            ],
+            "layovers": [
+              70
+            ]
+          }
+        },
+        "offers": [
+          {
+            "slot": "ua-economy",
+            "flight": "ua",
+            "cabin": "ECONOMY",
+            "fare_cents": 15900
+          },
+          {
+            "slot": "dl-economy",
+            "flight": "dl",
+            "cabin": "ECONOMY",
+            "fare_cents": 18400
+          },
+          {
+            "slot": "aa-economy",
+            "flight": "aa",
+            "cabin": "ECONOMY",
+            "fare_cents": 17200
+          },
+          {
+            "slot": "ua-business",
+            "flight": "ua",
+            "cabin": "BUSINESS",
+            "fare_cents": 39000
+          }
+        ]
+      }
+    ]
+  },
+  "expected": {
+    "decision": "BOOK",
+    "offer_slots": [
+      "aa-economy",
+      "dl-economy",
+      "search-0:background-0-economy",
+      "ua-economy"
+    ],
+    "cabins": [
+      "ECONOMY"
+    ],
+    "reason_codes": [
+      "ASSIGNMENT_TRAVEL"
+    ],
+    "approvers": [
+      "NONE"
+    ],
+    "clauses": [
+      "DEFINITIONS",
+      "LONGER_TIER_SUMMARY",
+      "TRAVEL_TO_ASSIGNMENT"
+    ],
+    "unclear_phrase": ""
+  },
+  "must_keep": [
+    {
+      "lines": [
+        590,
+        593
+      ],
+      "sha256": "f6343794c874f2ce7e379fbac3aa5d1462de5dc351beff78fe008b3971ea70bc",
+      "quote": "You will be reimbursed for actual and reasonable expenses for your first trip to your TDA location, and back to your primary residence at the conclusion of your assignment. You are expected to drive if the distance between the two locations is less than 400 miles. If the distance between locations is 400 miles or greater, you have the option to drive or fly to and from your TDA location.",
+      "why": "first trip out and back at the end: drive under 400 miles, drive or fly at 400 or more"
+    },
+    {
+      "lines": [
+        143,
+        147
+      ],
+      "sha256": "0bbed99318d3bfd466c7487d59ba53d8588a3637aee4da4923c2bfde06ada2f0",
+      "quote": "It is the distance between your permanent primary residence address and your temporary TDA residence address using the most direct ground travel route.",
+      "why": "the 400-mile distance is between the residences, by ground"
+    },
+    {
+      "lines": [
+        596,
+        598
+      ],
+      "sha256": "5506bac53c86770ed3d5c757f03ebc6d73ce1523cacbe716b2e11c565eb57329",
+      "quote": "If you choose to fly, and your assignment is greater than six months (181 days), Chevron will arrange for the shipment of your personal vehicle, and you will be reimbursed for economy airfare to your new assignment.",
+      "why": "economy airfare for a flyer on an assignment over six months"
+    },
+    {
+      "lines": [
+        269,
+        271
+      ],
+      "sha256": "37be0585c7da9a89deb768ef822d43dc962b2396608dfc93292afaee1c71434f",
+      "quote": "Travel to and from • Reimbursement of mileage or airfare, reasonable lodging and meal per Temporary diem. • Airfare provided if distance between locations is 400 miles or greater.",
+      "why": "the 181-365 day summary: airfare at 400 miles or more"
+    }
+  ],
+  "distractors": [
+    {
+      "lines": [
+        613,
+        614
+      ],
+      "quote": "If the distance between your permanent and TDA work locations is less than 400 miles, you will be reimbursed to drive your personal automobile to your new assignment.",
+      "why": "the driving rule measures the work locations; airfare uses the residences (lines 143-147)"
+    },
+    {
+      "lines": [
+        624,
+        625
+      ],
+      "quote": "greater than 400 miles from your current work location",
+      "why": "vehicle shipment, with different words"
+    }
+  ],
+  "design_notes": "Residences 400 miles apart by road: '400 miles or greater' (lines 592-593, 271), so flying is an option, and a 270-day assignment gets economy airfare (lines 596-598). The 400-mile distance is the residences' ground distance (lines 143-147). The workplaces are the same distance apart (audit: with them at 352 miles, line 613's 'work locations ... less than 400 miles, you will be reimbursed to drive' gave the booking side a second reading)."
+}

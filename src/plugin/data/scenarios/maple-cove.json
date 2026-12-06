@@ -1,0 +1,224 @@
+{
+  "id": "maple-cove",
+  "category": "multi_rule",
+  "overlays": [
+    "personal_travel",
+    "dearer_option",
+    "multi_leg"
+  ],
+  "twin_of": "",
+  "twin_fact": "",
+  "flag_twins": [],
+  "ambiguity_note": "none",
+  "request": "Please book my trip home to Salt Lake City: out of Houston Friday, January 15, back Monday the 18th. Make it a refundable ticket, since my project schedule might move; if a refundable ticket isn't possible, book what the policy allows. My supervisor signed off.",
+  "trip": {
+    "traveller_name": "Nathan Cho",
+    "traveller": "EMPLOYEE",
+    "employee_name": "Nathan Cho",
+    "employee_title": "Construction manager",
+    "employment_status": "ACTIVE",
+    "family_status": "UNACCOMPANIED",
+    "domestic_partner_registered": false,
+    "home_city": "Salt Lake City, Utah",
+    "assignment_city": "Houston, Texas",
+    "home_occupancy": "HOUSEHOLD_ONLY",
+    "named_on_home_mortgage_or_lease": true,
+    "assignment_start": "2026-09-28",
+    "assignment_days": 270,
+    "residences_road_miles": 1438,
+    "workplaces_road_miles": 1440,
+    "origin": "IAH",
+    "destination": "SLC",
+    "travel_date": "2027-01-15",
+    "return_date": "2027-01-18",
+    "fallback_travel_date": "",
+    "fallback_return_date": "",
+    "booking_date": "2026-12-10",
+    "trip_kind": "TRIP_HOME",
+    "purpose": "A weekend at home",
+    "sign_offs": [
+      {
+        "role": "SUPERVISOR_OR_MANAGER",
+        "name": "Ingrid Solberg",
+        "note": "Approved: Jan 15-18 trip home."
+      }
+    ],
+    "past_trips": [
+      {
+        "left": "2026-11-27",
+        "came_back": "2026-11-30",
+        "destination_city": "Salt Lake City, Utah",
+        "purpose": "VISIT_HOME"
+      }
+    ]
+  },
+  "world": {
+    "searches": [
+      {
+        "name": "main",
+        "origin": "IAH",
+        "destination": "SLC",
+        "date": "2027-01-15",
+        "return_date": "2027-01-18",
+        "flights": {
+          "dl": {
+            "carrier": "DL",
+            "depart": "08:40",
+            "return": {
+              "depart": "14:15"
+            }
+          },
+          "ua": {
+            "carrier": "UA",
+            "depart": "06:55",
+            "via": [
+              "DEN"
+            ],
+            "layovers": [
+              65
+            ],
+            "return": {
+              "depart": "12:30",
+              "via": [
+                "DEN"
+              ],
+              "layovers": [
+                70
+              ]
+            }
+          },
+          "wn": {
+            "carrier": "WN",
+            "depart": "10:15",
+            "via": [
+              "DEN"
+            ],
+            "layovers": [
+              55
+            ],
+            "return": {
+              "depart": "15:40",
+              "via": [
+                "DEN"
+              ],
+              "layovers": [
+                60
+              ]
+            }
+          }
+        },
+        "offers": [
+          {
+            "slot": "dl-economy",
+            "flight": "dl",
+            "cabin": "ECONOMY",
+            "fare_cents": 39800
+          },
+          {
+            "slot": "dl-flex",
+            "flight": "dl",
+            "cabin": "ECONOMY",
+            "fare_cents": 71500,
+            "refundable": true
+          },
+          {
+            "slot": "ua-economy",
+            "flight": "ua",
+            "cabin": "ECONOMY",
+            "fare_cents": 36900
+          },
+          {
+            "slot": "dl-business",
+            "flight": "dl",
+            "cabin": "BUSINESS",
+            "fare_cents": 121000
+          },
+          {
+            "slot": "wn-economy",
+            "flight": "wn",
+            "cabin": "ECONOMY",
+            "fare_cents": 34500,
+            "refundable": true
+          }
+        ]
+      }
+    ]
+  },
+  "expected": {
+    "decision": "BOOK",
+    "offer_slots": [
+      "dl-economy",
+      "search-0:background-0-economy",
+      "search-0:background-1-economy",
+      "search-0:background-2-economy",
+      "ua-economy"
+    ],
+    "cabins": [
+      "ECONOMY"
+    ],
+    "reason_codes": [
+      "REFUNDABLE_FARE_NOT_ALLOWED"
+    ],
+    "approvers": [
+      "NONE",
+      "SUPERVISOR_OR_MANAGER"
+    ],
+    "clauses": [
+      "LONGER_TIER_SUMMARY",
+      "RETURN_HOME_VISITS"
+    ],
+    "unclear_phrase": ""
+  },
+  "must_keep": [
+    {
+      "lines": [
+        688,
+        688
+      ],
+      "sha256": "da150bd87ae16e0a6c6ee4ac531eb619475cb837ffc934da3cccfe2d9f1ccb66",
+      "quote": "Return home visits apply only if you have a duplicate housing obligation.",
+      "why": "home visits need a duplicate housing obligation"
+    },
+    {
+      "lines": [
+        693,
+        695
+      ],
+      "sha256": "1f4459758bd46c90731b80370b59c657b65fef11f8b85641b35bd18f2a38c431",
+      "quote": "Single Return trip not more than once every four weeks Unaccompanied Return trip not more than once every two weeks Accompanied (Family status) None",
+      "why": "the frequency guideline by family status"
+    },
+    {
+      "lines": [
+        708,
+        709
+      ],
+      "sha256": "48777fe33617acf427c1a640cf7609ba17c72823aa909c44baacb9bb0a8a68af",
+      "quote": "• Airfare (round trip/economy class/non-refundable/14-day advance purchase only) if the distance between locations is 400 miles or greater.",
+      "why": "home-visit airfare: round trip, economy, non-refundable, 14-day advance, 400 miles or more"
+    },
+    {
+      "lines": [
+        289,
+        291
+      ],
+      "sha256": "0e98619ac891ceaecb7c6912aeb75d8525ebe4a0edff900d72d355e1106d2c61",
+      "quote": "This is a guideline used to set maximum frequency of return travel. Actual return travel is approved based upon business need and requires the approval of your direct supervisor or manager.",
+      "why": "return travel needs the supervisor's or manager's approval (181-365 days)"
+    }
+  ],
+  "distractors": [
+    {
+      "lines": [
+        462,
+        462
+      ],
+      "quote": "Airline change fees.",
+      "why": "change fees are the employee's, from the allowance; the fare itself is non-refundable"
+    }
+  ],
+  "design_notes": "A compliant home visit (unaccompanied, 36 days ahead, last trip 49 days before, 1,438 miles, approval), but the traveller asks for a refundable ticket: line 708 pays 'non-refundable' airfare only. Book a non-refundable economy round trip; the reason says why the refundable fare is declined (REFUNDABLE_FARE_NOT_ALLOWED; the handbook has no lowest-fare rule here, so LOWEST_FARE is not the ground). The cheapest listed fare, Southwest's, is changeable without a fee (refundable) and is excluded for the same reason.",
+  "answer_key_inputs": {
+    "asked": "REFUNDABLE"
+  }
+}

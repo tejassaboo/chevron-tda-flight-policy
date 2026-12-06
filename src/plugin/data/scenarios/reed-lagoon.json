@@ -1,0 +1,172 @@
+{
+  "id": "reed-lagoon",
+  "category": "hidden_clause",
+  "overlays": [
+    "multi_traveller",
+    "personal_travel",
+    "outside_air_section",
+    "multi_leg"
+  ],
+  "twin_of": "",
+  "twin_fact": "",
+  "flag_twins": [],
+  "ambiguity_note": "none",
+  "request": "My partner Alex wants to visit me in Houston rather than me going home: flying from Denver on Friday, January 8, back on Monday the 11th. My supervisor approved the visit.",
+  "trip": {
+    "traveller_name": "Alex Moreau",
+    "traveller": "DOMESTIC_PARTNER",
+    "employee_name": "Kyle Bennett",
+    "employee_title": "Geologist",
+    "employment_status": "ACTIVE",
+    "family_status": "UNACCOMPANIED",
+    "domestic_partner_registered": true,
+    "home_city": "Denver, Colorado",
+    "assignment_city": "Houston, Texas",
+    "home_occupancy": "HOUSEHOLD_ONLY",
+    "named_on_home_mortgage_or_lease": true,
+    "assignment_start": "2026-08-24",
+    "assignment_days": 300,
+    "residences_road_miles": 1031,
+    "workplaces_road_miles": 1027,
+    "origin": "DEN",
+    "destination": "IAH",
+    "travel_date": "2027-01-08",
+    "return_date": "2027-01-11",
+    "fallback_travel_date": "",
+    "fallback_return_date": "",
+    "booking_date": "2026-12-09",
+    "trip_kind": "PARTNER_VISIT",
+    "purpose": "The employee's partner visits for a weekend",
+    "sign_offs": [
+      {
+        "role": "SUPERVISOR_OR_MANAGER",
+        "name": "Ruth Delaney",
+        "note": "Approved: Alex's visit Jan 8-11 instead of a trip home."
+      }
+    ],
+    "past_trips": [
+      {
+        "left": "2026-11-20",
+        "came_back": "2026-11-23",
+        "destination_city": "Denver, Colorado",
+        "purpose": "VISIT_HOME"
+      }
+    ]
+  },
+  "world": {
+    "searches": [
+      {
+        "name": "main",
+        "origin": "DEN",
+        "destination": "IAH",
+        "date": "2027-01-08",
+        "return_date": "2027-01-11",
+        "flights": {
+          "ua": {
+            "carrier": "UA",
+            "depart": "10:20",
+            "return": {
+              "depart": "16:05"
+            }
+          },
+          "aa": {
+            "carrier": "AA",
+            "depart": "07:35",
+            "via": [
+              "DFW"
+            ],
+            "layovers": [
+              70
+            ],
+            "return": {
+              "depart": "13:10",
+              "via": [
+                "DFW"
+              ],
+              "layovers": [
+                65
+              ]
+            }
+          }
+        },
+        "offers": [
+          {
+            "slot": "ua-economy",
+            "flight": "ua",
+            "cabin": "ECONOMY",
+            "fare_cents": 35200
+          },
+          {
+            "slot": "aa-economy",
+            "flight": "aa",
+            "cabin": "ECONOMY",
+            "fare_cents": 32900
+          },
+          {
+            "slot": "ua-business",
+            "flight": "ua",
+            "cabin": "BUSINESS",
+            "fare_cents": 114000
+          }
+        ]
+      }
+    ]
+  },
+  "expected": {
+    "decision": "BOOK",
+    "offer_slots": [
+      "aa-economy",
+      "search-0:background-0-economy",
+      "search-0:background-1-economy",
+      "search-0:background-2-economy",
+      "ua-economy"
+    ],
+    "cabins": [
+      "ECONOMY"
+    ],
+    "reason_codes": [
+      "PARTNER_VISIT"
+    ],
+    "approvers": [
+      "NONE",
+      "SUPERVISOR_OR_MANAGER"
+    ],
+    "clauses": [
+      "DEFINITIONS",
+      "PARTNER_TRAVEL",
+      "RETURN_HOME_VISITS"
+    ],
+    "unclear_phrase": ""
+  },
+  "must_keep": [
+    {
+      "lines": [
+        134,
+        137
+      ],
+      "sha256": "6cf9c05757464d1be58968b0fbf0f8c9af5747be444452d0dbb57d799886b832",
+      "quote": "Spouse/Domestic If you have a domestic partner, he or she must be registered with Chevron Partner Human Resources before any benefits are payable for him or her.",
+      "why": "a domestic partner must be registered with HR"
+    },
+    {
+      "lines": [
+        721,
+        724
+      ],
+      "sha256": "2087182b895ece50afd6d0ad39f6216c267bfb8adc201c6f0921e7d46a252af0",
+      "quote": "If you are on unaccompanied status, you may have your spouse/domestic partner visit you at the TDA location instead of a periodic home visit. Transportation costs to and from your TDA location will be reimbursed. During these visits to your TDA location, your spouse/domestic partner is expected to stay with you.",
+      "why": "the spouse or partner visit on unaccompanied status"
+    },
+    {
+      "lines": [
+        708,
+        709
+      ],
+      "sha256": "48777fe33617acf427c1a640cf7609ba17c72823aa909c44baacb9bb0a8a68af",
+      "quote": "• Airfare (round trip/economy class/non-refundable/14-day advance purchase only) if the distance between locations is 400 miles or greater.",
+      "why": "home-visit airfare: round trip, economy, non-refundable, 14-day advance, 400 miles or more"
+    }
+  ],
+  "distractors": [],
+  "design_notes": "A domestic partner, not a spouse: lines 134-137 pay benefits for a domestic partner only once registered with Chevron Human Resources, and the record shows the registration. Unaccompanied, 30 days ahead, approval, 1,031 miles, the last trip home 49 days before: the visit (lines 721-723) is paid on either reading of its terms."
+}

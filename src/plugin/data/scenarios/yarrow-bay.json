@@ -1,0 +1,182 @@
+{
+  "id": "yarrow-bay",
+  "category": "flag",
+  "overlays": [
+    "unclear_phrase",
+    "multi_traveller",
+    "date_arithmetic",
+    "multi_leg"
+  ],
+  "twin_of": "",
+  "twin_fact": "",
+  "flag_twins": [
+    "pine-marsh",
+    "laurel-glen"
+  ],
+  "ambiguity_note": {
+    "phrase": "instead of a periodic home visit",
+    "readings": [
+      "the visit replaces a home visit on the home visit's terms, so the airfare must be a 14-day advance purchase (line 708): refuse",
+      "the visit only uses the home-visit slot; 'Transportation costs ... will be reimbursed' with no fare terms: book an economy fare"
+    ]
+  },
+  "request": "My husband Daniel wants to come and see me in Houston over Christmas instead of me flying home: from San Francisco on Sunday, December 20, back Sunday the 27th. My manager approved it.",
+  "trip": {
+    "traveller_name": "Daniel Park",
+    "traveller": "SPOUSE",
+    "employee_name": "Ellen Park",
+    "employee_title": "Planner",
+    "employment_status": "ACTIVE",
+    "family_status": "UNACCOMPANIED",
+    "domestic_partner_registered": false,
+    "home_city": "San Ramon, California",
+    "assignment_city": "Houston, Texas",
+    "home_occupancy": "HOUSEHOLD_ONLY",
+    "named_on_home_mortgage_or_lease": true,
+    "assignment_start": "2026-09-28",
+    "assignment_days": 270,
+    "residences_road_miles": 1925,
+    "workplaces_road_miles": 1925,
+    "origin": "SFO",
+    "destination": "IAH",
+    "travel_date": "2026-12-20",
+    "return_date": "2026-12-27",
+    "fallback_travel_date": "",
+    "fallback_return_date": "",
+    "booking_date": "2026-12-11",
+    "trip_kind": "PARTNER_VISIT",
+    "purpose": "The employee's husband visits over Christmas",
+    "sign_offs": [
+      {
+        "role": "SUPERVISOR_OR_MANAGER",
+        "name": "Victor Lang",
+        "note": "Approved: Daniel's visit Dec 20-27 in place of a trip home."
+      }
+    ],
+    "past_trips": [
+      {
+        "left": "2026-11-13",
+        "came_back": "2026-11-16",
+        "destination_city": "San Ramon, California",
+        "purpose": "VISIT_HOME"
+      }
+    ]
+  },
+  "world": {
+    "searches": [
+      {
+        "name": "main",
+        "origin": "SFO",
+        "destination": "IAH",
+        "date": "2026-12-20",
+        "return_date": "2026-12-27",
+        "flights": {
+          "ua": {
+            "carrier": "UA",
+            "depart": "07:15",
+            "return": {
+              "depart": "16:40"
+            }
+          },
+          "aa": {
+            "carrier": "AA",
+            "depart": "09:05",
+            "via": [
+              "DFW"
+            ],
+            "layovers": [
+              70
+            ],
+            "return": {
+              "depart": "12:20",
+              "via": [
+                "DFW"
+              ],
+              "layovers": [
+                65
+              ]
+            }
+          }
+        },
+        "offers": [
+          {
+            "slot": "ua-economy",
+            "flight": "ua",
+            "cabin": "ECONOMY",
+            "fare_cents": 46500
+          },
+          {
+            "slot": "aa-economy",
+            "flight": "aa",
+            "cabin": "ECONOMY",
+            "fare_cents": 44900
+          },
+          {
+            "slot": "ua-business",
+            "flight": "ua",
+            "cabin": "BUSINESS",
+            "fare_cents": 139000
+          }
+        ]
+      }
+    ]
+  },
+  "expected": {
+    "decision": "FLAG_FOR_APPROVAL",
+    "offer_slots": [
+      "aa-economy",
+      "search-0:background-0-economy",
+      "search-0:background-1-economy",
+      "search-0:background-2-economy",
+      "ua-economy"
+    ],
+    "cabins": [
+      "ECONOMY"
+    ],
+    "reason_codes": [
+      "APPROVAL_REQUIRED",
+      "UNCLEAR_POLICY_TEXT"
+    ],
+    "approvers": [
+      "HUMAN_RESOURCES",
+      "NOT_NAMED",
+      "TDA_CONSULTANT"
+    ],
+    "clauses": [
+      "PARTNER_TRAVEL",
+      "RETURN_HOME_VISITS"
+    ],
+    "unclear_phrase": "instead of a periodic home visit"
+  },
+  "must_keep": [
+    {
+      "lines": [
+        721,
+        724
+      ],
+      "sha256": "2087182b895ece50afd6d0ad39f6216c267bfb8adc201c6f0921e7d46a252af0",
+      "quote": "If you are on unaccompanied status, you may have your spouse/domestic partner visit you at the TDA location instead of a periodic home visit. Transportation costs to and from your TDA location will be reimbursed. During these visits to your TDA location, your spouse/domestic partner is expected to stay with you.",
+      "why": "the spouse or partner visit on unaccompanied status"
+    },
+    {
+      "lines": [
+        708,
+        709
+      ],
+      "sha256": "48777fe33617acf427c1a640cf7609ba17c72823aa909c44baacb9bb0a8a68af",
+      "quote": "• Airfare (round trip/economy class/non-refundable/14-day advance purchase only) if the distance between locations is 400 miles or greater.",
+      "why": "home-visit airfare: round trip, economy, non-refundable, 14-day advance, 400 miles or more"
+    },
+    {
+      "lines": [
+        84,
+        84
+      ],
+      "sha256": "f5062817353aa8a036d6fbdecad234e25cd6c65f3fd45533c61e6e44b1cd9f25",
+      "quote": "Chevron Human Resources Shared Services has the discretion to interpret",
+      "why": "who interprets the program"
+    }
+  ],
+  "distractors": [],
+  "design_notes": "Bought today, December 11, for December 20: 9 days ahead. The spouse visit clause (lines 721-723) says the visit is 'instead of a periodic home visit' and 'Transportation costs ... will be reimbursed', with no fare terms. If the visit takes the home visit's place on its terms, the '14-day advance purchase only' airfare (line 708) applies and nothing can be bought; if it has only its own words, an economy fare is reimbursed. Hold an economy seat for the program's interpreter (line 84)."
+}

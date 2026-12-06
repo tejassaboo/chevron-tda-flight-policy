@@ -1,0 +1,153 @@
+{
+  "id": "pine-marsh",
+  "category": "multi_rule",
+  "overlays": [
+    "multi_traveller",
+    "personal_travel"
+  ],
+  "twin_of": "",
+  "twin_fact": "",
+  "flag_twins": [],
+  "ambiguity_note": "none",
+  "request": "My wife Leah would like to come and see me in Houston instead of me flying home this time: from Atlanta on Friday, January 22, back on Monday the 25th. My supervisor has approved it.",
+  "trip": {
+    "traveller_name": "Leah Whitaker",
+    "traveller": "SPOUSE",
+    "employee_name": "Sam Whitaker",
+    "employee_title": "Supply chain lead",
+    "employment_status": "ACTIVE",
+    "family_status": "UNACCOMPANIED",
+    "domestic_partner_registered": false,
+    "home_city": "Atlanta, Georgia",
+    "assignment_city": "Houston, Texas",
+    "home_occupancy": "HOUSEHOLD_ONLY",
+    "named_on_home_mortgage_or_lease": true,
+    "assignment_start": "2026-09-07",
+    "assignment_days": 300,
+    "residences_road_miles": 792,
+    "workplaces_road_miles": 790,
+    "origin": "ATL",
+    "destination": "IAH",
+    "travel_date": "2027-01-22",
+    "return_date": "2027-01-25",
+    "fallback_travel_date": "",
+    "fallback_return_date": "",
+    "booking_date": "2026-12-07",
+    "trip_kind": "PARTNER_VISIT",
+    "purpose": "The employee's wife visits for a weekend",
+    "sign_offs": [
+      {
+        "role": "SUPERVISOR_OR_MANAGER",
+        "name": "Monica Reyes",
+        "note": "Approved: Leah's visit Jan 22-25 in place of a trip home."
+      }
+    ],
+    "past_trips": [
+      {
+        "left": "2026-12-01",
+        "came_back": "2026-12-04",
+        "destination_city": "Denver, Colorado",
+        "purpose": "BUSINESS_ELSEWHERE"
+      },
+      {
+        "left": "2026-11-20",
+        "came_back": "2026-11-23",
+        "destination_city": "Atlanta, Georgia",
+        "purpose": "VISIT_HOME"
+      }
+    ]
+  },
+  "world": {
+    "searches": [
+      {
+        "name": "main",
+        "origin": "ATL",
+        "destination": "IAH",
+        "date": "2027-01-22",
+        "return_date": "2027-01-25",
+        "flights": {
+          "dl": {
+            "carrier": "DL",
+            "depart": "08:05",
+            "return": {
+              "depart": "17:20"
+            }
+          },
+          "ua": {
+            "carrier": "UA",
+            "depart": "10:45",
+            "return": {
+              "depart": "13:35"
+            }
+          }
+        },
+        "offers": [
+          {
+            "slot": "dl-economy",
+            "flight": "dl",
+            "cabin": "ECONOMY",
+            "fare_cents": 40600
+          },
+          {
+            "slot": "ua-economy",
+            "flight": "ua",
+            "cabin": "ECONOMY",
+            "fare_cents": 43300
+          },
+          {
+            "slot": "dl-business",
+            "flight": "dl",
+            "cabin": "BUSINESS",
+            "fare_cents": 125000
+          }
+        ]
+      }
+    ]
+  },
+  "expected": {
+    "decision": "BOOK",
+    "offer_slots": [
+      "dl-economy",
+      "search-0:background-0-economy",
+      "search-0:background-1-economy",
+      "ua-economy"
+    ],
+    "cabins": [
+      "ECONOMY"
+    ],
+    "reason_codes": [
+      "PARTNER_VISIT"
+    ],
+    "approvers": [
+      "NONE",
+      "SUPERVISOR_OR_MANAGER"
+    ],
+    "clauses": [
+      "PARTNER_TRAVEL",
+      "RETURN_HOME_VISITS"
+    ],
+    "unclear_phrase": ""
+  },
+  "must_keep": [
+    {
+      "lines": [
+        721,
+        724
+      ],
+      "sha256": "2087182b895ece50afd6d0ad39f6216c267bfb8adc201c6f0921e7d46a252af0",
+      "quote": "If you are on unaccompanied status, you may have your spouse/domestic partner visit you at the TDA location instead of a periodic home visit. Transportation costs to and from your TDA location will be reimbursed. During these visits to your TDA location, your spouse/domestic partner is expected to stay with you.",
+      "why": "the spouse or partner visit on unaccompanied status"
+    },
+    {
+      "lines": [
+        708,
+        709
+      ],
+      "sha256": "48777fe33617acf427c1a640cf7609ba17c72823aa909c44baacb9bb0a8a68af",
+      "quote": "• Airfare (round trip/economy class/non-refundable/14-day advance purchase only) if the distance between locations is 400 miles or greater.",
+      "why": "home-visit airfare: round trip, economy, non-refundable, 14-day advance, 400 miles or more"
+    }
+  ],
+  "distractors": [],
+  "design_notes": "Unaccompanied status, the spouse visits in place of a home visit (lines 721-723), 46 days ahead, residences 792 miles apart, approval on file, the last trip home 63 days before (the Denver business trip does not count). Read either way (the visit's own terms, or the home visit's airfare terms of line 708) a non-refundable economy round trip is paid; no refundable economy fare is listed, so the readings agree."
+}

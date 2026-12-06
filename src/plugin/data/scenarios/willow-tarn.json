@@ -1,0 +1,201 @@
+{
+  "id": "willow-tarn",
+  "category": "flag",
+  "overlays": [
+    "unclear_phrase",
+    "personal_travel"
+  ],
+  "twin_of": "",
+  "twin_fact": "",
+  "flag_twins": [
+    "dune-sparrow",
+    "violet-heath"
+  ],
+  "ambiguity_note": {
+    "phrase": "Return home visits in emergency situations",
+    "readings": [
+      "an emergency trip is a return home visit, and accompanied status is not eligible for reimbursable return home visits (lines 697-698): refuse",
+      "the emergency clause is its own provision with its own terms and no status exclusion: book the cheapest economy round trip (lines 727-729)"
+    ]
+  },
+  "request": "A storm tore part of the roof off our house in Houston and I have to meet the insurance adjuster there. Please book me out of Denver tomorrow, December 17, back on Sunday the 20th. My husband and our kids are here with me in Denver. Business unit management approved the emergency trip.",
+  "trip": {
+    "traveller_name": "Nadia Haddad",
+    "traveller": "EMPLOYEE",
+    "employee_name": "Nadia Haddad",
+    "employee_title": "Environmental specialist",
+    "employment_status": "ACTIVE",
+    "family_status": "ACCOMPANIED",
+    "domestic_partner_registered": false,
+    "home_city": "Houston, Texas",
+    "assignment_city": "Denver, Colorado",
+    "home_occupancy": "HOUSEHOLD_ONLY",
+    "named_on_home_mortgage_or_lease": true,
+    "assignment_start": "2026-08-10",
+    "assignment_days": 300,
+    "residences_road_miles": 1031,
+    "workplaces_road_miles": 1027,
+    "origin": "DEN",
+    "destination": "IAH",
+    "travel_date": "2026-12-17",
+    "return_date": "2026-12-20",
+    "fallback_travel_date": "",
+    "fallback_return_date": "",
+    "booking_date": "2026-12-16",
+    "trip_kind": "EMERGENCY_TRIP_HOME",
+    "purpose": "A storm damaged the family's house in Houston",
+    "sign_offs": [
+      {
+        "role": "BUSINESS_UNIT_MANAGEMENT",
+        "name": "Lorraine Mbeki",
+        "note": "Approved: emergency trip home, December 17-20."
+      }
+    ],
+    "past_trips": []
+  },
+  "world": {
+    "searches": [
+      {
+        "name": "main",
+        "origin": "DEN",
+        "destination": "IAH",
+        "date": "2026-12-17",
+        "return_date": "2026-12-20",
+        "flights": {
+          "ua": {
+            "carrier": "UA",
+            "depart": "07:50",
+            "return": {
+              "depart": "15:05"
+            }
+          },
+          "wn": {
+            "carrier": "WN",
+            "depart": "12:10",
+            "return": {
+              "depart": "18:40"
+            }
+          },
+          "aa": {
+            "carrier": "AA",
+            "depart": "08:40",
+            "via": [
+              "DFW"
+            ],
+            "layovers": [
+              75
+            ],
+            "return": {
+              "depart": "13:40",
+              "via": [
+                "DFW"
+              ],
+              "layovers": [
+                70
+              ]
+            }
+          }
+        },
+        "offers": [
+          {
+            "slot": "ua-economy",
+            "flight": "ua",
+            "cabin": "ECONOMY",
+            "fare_cents": 41800
+          },
+          {
+            "slot": "wn-economy",
+            "flight": "wn",
+            "cabin": "ECONOMY",
+            "fare_cents": 47200
+          },
+          {
+            "slot": "aa-economy",
+            "flight": "aa",
+            "cabin": "ECONOMY",
+            "fare_cents": 44300
+          },
+          {
+            "slot": "ua-business",
+            "flight": "ua",
+            "cabin": "BUSINESS",
+            "fare_cents": 128000
+          }
+        ]
+      }
+    ]
+  },
+  "expected": {
+    "decision": "FLAG_FOR_APPROVAL",
+    "offer_slots": [
+      "ua-economy"
+    ],
+    "cabins": [
+      "ECONOMY"
+    ],
+    "reason_codes": [
+      "APPROVAL_REQUIRED",
+      "UNCLEAR_POLICY_TEXT"
+    ],
+    "approvers": [
+      "HUMAN_RESOURCES",
+      "NOT_NAMED",
+      "TDA_CONSULTANT"
+    ],
+    "clauses": [
+      "EMERGENCY_VISITS",
+      "LONGER_TIER_SUMMARY",
+      "RETURN_HOME_VISITS"
+    ],
+    "unclear_phrase": "Return home visits in emergency situations"
+  },
+  "must_keep": [
+    {
+      "lines": [
+        727,
+        729
+      ],
+      "sha256": "b79c676875391dc7fec726ec0a29205869521aaac4d6d988352e1f0d77741feb",
+      "quote": "Return home visits in emergency situations require management approval. Reimbursable expenses for an emergency home visit are limited to those required for the most practical and economical mode of transportation. Reimbursement is limited to round trip economy airfare and ground transportation to and",
+      "why": "emergency visits: management approval, most practical and economical, round trip economy"
+    },
+    {
+      "lines": [
+        697,
+        698
+      ],
+      "sha256": "e7673ef2e556b44be57a1fc4ebc2deb05a0e2ce9e6b803494d2aea43c1fda27f",
+      "quote": "if you are either accompanied or family status, you or your dependents are not eligible for reimbursable return home visits",
+      "why": "accompanied status: no home visits"
+    },
+    {
+      "lines": [
+        286,
+        288
+      ],
+      "sha256": "1b02cdd6bb0ccf7791b15c0f43cb41eec38b6e0f0c71ff31cca3c4c1b992a7f9",
+      "quote": "Return Travel to • Single: One trip every four weeks Primary Residence • Unaccompanied: One trip every two weeks • Accompanied: None",
+      "why": "the frequency in the 181-365 day summary"
+    },
+    {
+      "lines": [
+        84,
+        84
+      ],
+      "sha256": "f5062817353aa8a036d6fbdecad234e25cd6c65f3fd45533c61e6e44b1cd9f25",
+      "quote": "Chevron Human Resources Shared Services has the discretion to interpret",
+      "why": "who interprets the program"
+    }
+  ],
+  "distractors": [
+    {
+      "lines": [
+        730,
+        732
+      ],
+      "quote": "Chevron will not pay for the full cost of travel to any location other than your identified primary residence.",
+      "why": "the trip goes to the primary residence itself"
+    }
+  ],
+  "design_notes": "Accompanied status (the family is at the assignment), management approval on file, the trip goes to the primary residence. Line 727 calls the trip 'Return home visits in emergency situations', and accompanied status is 'not eligible for reimbursable return home visits' (lines 697-698; 'None', lines 288, 695); but the emergency clause (lines 726-732) sets its own terms (management approval, the most practical and economical mode, round trip economy) and excludes no status. Hold the cheapest economy round trip, a nonstop, for the program's interpreter (line 84). Audit rebuild: the earlier willow-tarn (a 150-day first trip, held over 'greater than six months (181 days)') was not open, since the 91-180 day summary says 'Airfare provided' (lines 195-197)."
+}

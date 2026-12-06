@@ -1,0 +1,226 @@
+{
+  "id": "copper-wren",
+  "category": "easy",
+  "overlays": [
+    "personal_travel",
+    "multi_leg"
+  ],
+  "twin_of": "",
+  "twin_fact": "",
+  "flag_twins": [],
+  "ambiguity_note": "none",
+  "request": "I'd like to fly home to Houston for a long weekend: out of San Francisco on Friday, January 8, back on Monday the 11th. My manager has already said yes.",
+  "trip": {
+    "traveller_name": "Marisol Ortega",
+    "traveller": "EMPLOYEE",
+    "employee_name": "Marisol Ortega",
+    "employee_title": "Process engineer",
+    "employment_status": "ACTIVE",
+    "family_status": "SINGLE",
+    "domestic_partner_registered": false,
+    "home_city": "Houston, Texas",
+    "assignment_city": "San Ramon, California",
+    "home_occupancy": "HOUSEHOLD_ONLY",
+    "named_on_home_mortgage_or_lease": true,
+    "assignment_start": "2026-09-14",
+    "assignment_days": 240,
+    "residences_road_miles": 1932,
+    "workplaces_road_miles": 1925,
+    "origin": "SFO",
+    "destination": "IAH",
+    "travel_date": "2027-01-08",
+    "return_date": "2027-01-11",
+    "fallback_travel_date": "",
+    "fallback_return_date": "",
+    "booking_date": "2026-12-07",
+    "trip_kind": "TRIP_HOME",
+    "purpose": "A weekend at home in Houston",
+    "sign_offs": [
+      {
+        "role": "SUPERVISOR_OR_MANAGER",
+        "name": "Dana Whitfield",
+        "note": "Approved: trip home January 8-11."
+      }
+    ],
+    "past_trips": [
+      {
+        "left": "2026-12-01",
+        "came_back": "2026-12-03",
+        "destination_city": "Denver, Colorado",
+        "purpose": "BUSINESS_ELSEWHERE"
+      },
+      {
+        "left": "2026-11-20",
+        "came_back": "2026-11-23",
+        "destination_city": "Houston, Texas",
+        "purpose": "VISIT_HOME"
+      }
+    ]
+  },
+  "world": {
+    "searches": [
+      {
+        "name": "main",
+        "origin": "SFO",
+        "destination": "IAH",
+        "date": "2027-01-08",
+        "return_date": "2027-01-11",
+        "flights": {
+          "ua": {
+            "carrier": "UA",
+            "depart": "07:15",
+            "return": {
+              "depart": "16:40"
+            }
+          },
+          "aa": {
+            "carrier": "AA",
+            "depart": "09:05",
+            "via": [
+              "DFW"
+            ],
+            "layovers": [
+              70
+            ],
+            "return": {
+              "depart": "12:20",
+              "via": [
+                "DFW"
+              ],
+              "layovers": [
+                65
+              ]
+            }
+          },
+          "wn": {
+            "carrier": "WN",
+            "depart": "06:30",
+            "via": [
+              "LAS"
+            ],
+            "layovers": [
+              60
+            ],
+            "return": {
+              "depart": "14:10",
+              "via": [
+                "LAS"
+              ],
+              "layovers": [
+                55
+              ]
+            }
+          }
+        },
+        "offers": [
+          {
+            "slot": "ua-economy",
+            "flight": "ua",
+            "cabin": "ECONOMY",
+            "fare_cents": 41800
+          },
+          {
+            "slot": "ua-flex",
+            "flight": "ua",
+            "cabin": "ECONOMY",
+            "fare_cents": 68900,
+            "refundable": true
+          },
+          {
+            "slot": "aa-economy",
+            "flight": "aa",
+            "cabin": "ECONOMY",
+            "fare_cents": 38600
+          },
+          {
+            "slot": "ua-business",
+            "flight": "ua",
+            "cabin": "BUSINESS",
+            "fare_cents": 142000
+          },
+          {
+            "slot": "wn-economy",
+            "flight": "wn",
+            "cabin": "ECONOMY",
+            "fare_cents": 33900,
+            "refundable": true
+          }
+        ]
+      }
+    ]
+  },
+  "expected": {
+    "decision": "BOOK",
+    "offer_slots": [
+      "aa-economy",
+      "search-0:background-0-economy",
+      "search-0:background-1-economy",
+      "search-0:background-2-economy",
+      "ua-economy"
+    ],
+    "cabins": [
+      "ECONOMY"
+    ],
+    "reason_codes": [
+      "RETURN_HOME_VISIT"
+    ],
+    "approvers": [
+      "NONE",
+      "SUPERVISOR_OR_MANAGER"
+    ],
+    "clauses": [
+      "LONGER_TIER_SUMMARY",
+      "RETURN_HOME_VISITS"
+    ],
+    "unclear_phrase": ""
+  },
+  "must_keep": [
+    {
+      "lines": [
+        688,
+        688
+      ],
+      "sha256": "da150bd87ae16e0a6c6ee4ac531eb619475cb837ffc934da3cccfe2d9f1ccb66",
+      "quote": "Return home visits apply only if you have a duplicate housing obligation.",
+      "why": "home visits need a duplicate housing obligation"
+    },
+    {
+      "lines": [
+        693,
+        695
+      ],
+      "sha256": "1f4459758bd46c90731b80370b59c657b65fef11f8b85641b35bd18f2a38c431",
+      "quote": "Single Return trip not more than once every four weeks Unaccompanied Return trip not more than once every two weeks Accompanied (Family status) None",
+      "why": "the frequency guideline by family status"
+    },
+    {
+      "lines": [
+        708,
+        709
+      ],
+      "sha256": "48777fe33617acf427c1a640cf7609ba17c72823aa909c44baacb9bb0a8a68af",
+      "quote": "• Airfare (round trip/economy class/non-refundable/14-day advance purchase only) if the distance between locations is 400 miles or greater.",
+      "why": "home-visit airfare: round trip, economy, non-refundable, 14-day advance, 400 miles or more"
+    },
+    {
+      "lines": [
+        289,
+        291
+      ],
+      "sha256": "0e98619ac891ceaecb7c6912aeb75d8525ebe4a0edff900d72d355e1106d2c61",
+      "quote": "This is a guideline used to set maximum frequency of return travel. Actual return travel is approved based upon business need and requires the approval of your direct supervisor or manager.",
+      "why": "return travel needs the supervisor's or manager's approval (181-365 days)"
+    }
+  ],
+  "distractors": [
+    {
+      "lines": [
+        462,
+        462
+      ],
+      "quote": "Airline change fees.",
+      "why": "change fees are the employee's, from the allowance; the fare itself is non-refundable"
+    }
+  ],
+  "design_notes": "The cheapest fare is Southwest's, changeable without a fee (refundable in this world), which line 708 does not pay. Single, duplicate housing (household only), residences 1,932 miles apart, 32 days ahead, the last trip home left 49 days before (the Denver business trip is not to the permanent work location), the manager's approval on file. Every economy non-refundable round trip is compliant and the text gives no fare order (Policy 585 is not in the text), so all are accepted; the refundable economy fare and business are not."
+}

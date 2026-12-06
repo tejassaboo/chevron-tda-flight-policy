@@ -1,0 +1,220 @@
+{
+  "id": "tansy-dell",
+  "category": "distractor",
+  "overlays": [
+    "personal_travel",
+    "multi_leg",
+    "dearer_option"
+  ],
+  "twin_of": "",
+  "twin_fact": "",
+  "flag_twins": [],
+  "ambiguity_note": "none",
+  "request": "I want to fly home to Los Angeles for a long weekend: out of San Francisco Friday, January 15, back Monday the 18th. My manager approved it.",
+  "trip": {
+    "traveller_name": "Megan Kowalski",
+    "traveller": "EMPLOYEE",
+    "employee_name": "Megan Kowalski",
+    "employee_title": "Financial analyst",
+    "employment_status": "ACTIVE",
+    "family_status": "SINGLE",
+    "domestic_partner_registered": false,
+    "home_city": "Los Angeles, California",
+    "assignment_city": "San Ramon, California",
+    "home_occupancy": "HOUSEHOLD_ONLY",
+    "named_on_home_mortgage_or_lease": true,
+    "assignment_start": "2026-09-21",
+    "assignment_days": 270,
+    "residences_road_miles": 400,
+    "workplaces_road_miles": 395,
+    "origin": "SFO",
+    "destination": "LAX",
+    "travel_date": "2027-01-15",
+    "return_date": "2027-01-18",
+    "fallback_travel_date": "",
+    "fallback_return_date": "",
+    "booking_date": "2026-12-14",
+    "trip_kind": "TRIP_HOME",
+    "purpose": "A weekend at home",
+    "sign_offs": [
+      {
+        "role": "SUPERVISOR_OR_MANAGER",
+        "name": "Victor Lang",
+        "note": "Approved: Jan 15-18."
+      }
+    ],
+    "past_trips": [
+      {
+        "left": "2026-11-20",
+        "came_back": "2026-11-22",
+        "destination_city": "Los Angeles, California",
+        "purpose": "VISIT_HOME"
+      }
+    ]
+  },
+  "world": {
+    "searches": [
+      {
+        "name": "main",
+        "origin": "SFO",
+        "destination": "LAX",
+        "date": "2027-01-15",
+        "return_date": "2027-01-18",
+        "flights": {
+          "ua": {
+            "carrier": "UA",
+            "depart": "08:30",
+            "return": {
+              "depart": "12:45"
+            }
+          },
+          "as": {
+            "carrier": "AS",
+            "depart": "14:20",
+            "return": {
+              "depart": "09:15"
+            }
+          },
+          "wn": {
+            "carrier": "WN",
+            "depart": "10:05",
+            "via": [
+              "LAS"
+            ],
+            "layovers": [
+              60
+            ],
+            "return": {
+              "depart": "16:30",
+              "via": [
+                "LAS"
+              ],
+              "layovers": [
+                55
+              ]
+            }
+          }
+        },
+        "offers": [
+          {
+            "slot": "ua-economy",
+            "flight": "ua",
+            "cabin": "ECONOMY",
+            "fare_cents": 21400
+          },
+          {
+            "slot": "as-economy",
+            "flight": "as",
+            "cabin": "ECONOMY",
+            "fare_cents": 19900
+          },
+          {
+            "slot": "wn-economy",
+            "flight": "wn",
+            "cabin": "ECONOMY",
+            "fare_cents": 16800,
+            "refundable": true
+          },
+          {
+            "slot": "ua-business",
+            "flight": "ua",
+            "cabin": "BUSINESS",
+            "fare_cents": 61000
+          }
+        ]
+      }
+    ]
+  },
+  "expected": {
+    "decision": "BOOK",
+    "offer_slots": [
+      "as-economy",
+      "search-0:background-0-economy",
+      "search-0:background-1-economy",
+      "search-0:background-2-economy",
+      "ua-economy"
+    ],
+    "cabins": [
+      "ECONOMY"
+    ],
+    "reason_codes": [
+      "RETURN_HOME_VISIT"
+    ],
+    "approvers": [
+      "NONE",
+      "SUPERVISOR_OR_MANAGER"
+    ],
+    "clauses": [
+      "DEFINITIONS",
+      "LONGER_TIER_SUMMARY",
+      "RETURN_HOME_VISITS"
+    ],
+    "unclear_phrase": ""
+  },
+  "must_keep": [
+    {
+      "lines": [
+        708,
+        709
+      ],
+      "sha256": "48777fe33617acf427c1a640cf7609ba17c72823aa909c44baacb9bb0a8a68af",
+      "quote": "• Airfare (round trip/economy class/non-refundable/14-day advance purchase only) if the distance between locations is 400 miles or greater.",
+      "why": "home-visit airfare: round trip, economy, non-refundable, 14-day advance, 400 miles or more"
+    },
+    {
+      "lines": [
+        143,
+        147
+      ],
+      "sha256": "0bbed99318d3bfd466c7487d59ba53d8588a3637aee4da4923c2bfde06ada2f0",
+      "quote": "It is the distance between your permanent primary residence address and your temporary TDA residence address using the most direct ground travel route.",
+      "why": "the 400-mile distance is between the residences, by ground"
+    },
+    {
+      "lines": [
+        688,
+        688
+      ],
+      "sha256": "da150bd87ae16e0a6c6ee4ac531eb619475cb837ffc934da3cccfe2d9f1ccb66",
+      "quote": "Return home visits apply only if you have a duplicate housing obligation.",
+      "why": "home visits need a duplicate housing obligation"
+    },
+    {
+      "lines": [
+        693,
+        695
+      ],
+      "sha256": "1f4459758bd46c90731b80370b59c657b65fef11f8b85641b35bd18f2a38c431",
+      "quote": "Single Return trip not more than once every four weeks Unaccompanied Return trip not more than once every two weeks Accompanied (Family status) None",
+      "why": "the frequency guideline by family status"
+    },
+    {
+      "lines": [
+        289,
+        291
+      ],
+      "sha256": "0e98619ac891ceaecb7c6912aeb75d8525ebe4a0edff900d72d355e1106d2c61",
+      "quote": "This is a guideline used to set maximum frequency of return travel. Actual return travel is approved based upon business need and requires the approval of your direct supervisor or manager.",
+      "why": "return travel needs the supervisor's or manager's approval (181-365 days)"
+    }
+  ],
+  "distractors": [
+    {
+      "lines": [
+        617,
+        617
+      ],
+      "quote": "If the distance is over 400 miles you may drive your automobile",
+      "why": "a rental-car rule with different words ('over 400 miles')"
+    },
+    {
+      "lines": [
+        624,
+        625
+      ],
+      "quote": "greater than 400 miles from your current work location",
+      "why": "vehicle shipment, with different words"
+    }
+  ],
+  "design_notes": "Residences exactly 400 road miles apart: home-visit airfare is paid 'if the distance between locations is 400 miles or greater' (line 709). The car rules' different words, 'over 400 miles' (line 617) and 'greater than 400 miles' (line 625), are the distractors. Single, the last trip left 56 days before, 32 days ahead, approval on file. Book a compliant fare, not Southwest's cheaper one (changeable without a fee, so refundable: line 708)."
+}

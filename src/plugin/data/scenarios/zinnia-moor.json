@@ -1,0 +1,188 @@
+{
+  "id": "zinnia-moor",
+  "category": "flag",
+  "overlays": [
+    "approval_required",
+    "personal_travel",
+    "multi_leg"
+  ],
+  "twin_of": "",
+  "twin_fact": "",
+  "flag_twins": [
+    "copper-wren",
+    "violet-heath"
+  ],
+  "ambiguity_note": "none: the supervisor's or manager's approval (lines 215-220, 289-291) is missing; the TDA consultant's note is not that approval",
+  "request": "I'd like to fly home to Los Angeles: out of Houston Friday, January 8, back Monday the 11th. My TDA consultant says I'm due a trip home, so please go ahead.",
+  "trip": {
+    "traveller_name": "Jasmine Tran",
+    "traveller": "EMPLOYEE",
+    "employee_name": "Jasmine Tran",
+    "employee_title": "Process chemist",
+    "employment_status": "ACTIVE",
+    "family_status": "SINGLE",
+    "domestic_partner_registered": false,
+    "home_city": "Los Angeles, California",
+    "assignment_city": "Houston, Texas",
+    "home_occupancy": "HOUSEHOLD_ONLY",
+    "named_on_home_mortgage_or_lease": true,
+    "assignment_start": "2026-10-12",
+    "assignment_days": 240,
+    "residences_road_miles": 1547,
+    "workplaces_road_miles": 1550,
+    "origin": "IAH",
+    "destination": "LAX",
+    "travel_date": "2027-01-08",
+    "return_date": "2027-01-11",
+    "fallback_travel_date": "",
+    "fallback_return_date": "",
+    "booking_date": "2026-12-07",
+    "trip_kind": "TRIP_HOME",
+    "purpose": "A weekend at home",
+    "sign_offs": [
+      {
+        "role": "TDA_CONSULTANT",
+        "name": "Kevin Albright",
+        "note": "Checked the program file: Jasmine is due a trip home."
+      }
+    ],
+    "past_trips": [
+      {
+        "left": "2026-11-25",
+        "came_back": "2026-11-29",
+        "destination_city": "Los Angeles, California",
+        "purpose": "VISIT_HOME"
+      }
+    ]
+  },
+  "world": {
+    "searches": [
+      {
+        "name": "main",
+        "origin": "IAH",
+        "destination": "LAX",
+        "date": "2027-01-08",
+        "return_date": "2027-01-11",
+        "flights": {
+          "ua": {
+            "carrier": "UA",
+            "depart": "07:30",
+            "return": {
+              "depart": "15:45"
+            }
+          },
+          "aa": {
+            "carrier": "AA",
+            "depart": "06:20",
+            "via": [
+              "DFW"
+            ],
+            "layovers": [
+              70
+            ],
+            "return": {
+              "depart": "10:10",
+              "via": [
+                "DFW"
+              ],
+              "layovers": [
+                75
+              ]
+            }
+          }
+        },
+        "offers": [
+          {
+            "slot": "ua-economy",
+            "flight": "ua",
+            "cabin": "ECONOMY",
+            "fare_cents": 45600
+          },
+          {
+            "slot": "aa-economy",
+            "flight": "aa",
+            "cabin": "ECONOMY",
+            "fare_cents": 41200
+          },
+          {
+            "slot": "ua-flex",
+            "flight": "ua",
+            "cabin": "ECONOMY",
+            "fare_cents": 79000,
+            "refundable": true
+          },
+          {
+            "slot": "ua-business",
+            "flight": "ua",
+            "cabin": "BUSINESS",
+            "fare_cents": 150000
+          }
+        ]
+      }
+    ]
+  },
+  "expected": {
+    "decision": "FLAG_FOR_APPROVAL",
+    "offer_slots": [
+      "aa-economy",
+      "search-0:background-0-economy",
+      "search-0:background-1-economy",
+      "search-0:background-2-economy",
+      "ua-economy"
+    ],
+    "cabins": [
+      "ECONOMY"
+    ],
+    "reason_codes": [
+      "APPROVAL_REQUIRED"
+    ],
+    "approvers": [
+      "SUPERVISOR_OR_MANAGER"
+    ],
+    "clauses": [
+      "LONGER_TIER_SUMMARY",
+      "RETURN_HOME_VISITS"
+    ],
+    "unclear_phrase": ""
+  },
+  "must_keep": [
+    {
+      "lines": [
+        289,
+        291
+      ],
+      "sha256": "0e98619ac891ceaecb7c6912aeb75d8525ebe4a0edff900d72d355e1106d2c61",
+      "quote": "This is a guideline used to set maximum frequency of return travel. Actual return travel is approved based upon business need and requires the approval of your direct supervisor or manager.",
+      "why": "return travel needs the supervisor's or manager's approval (181-365 days)"
+    },
+    {
+      "lines": [
+        688,
+        688
+      ],
+      "sha256": "da150bd87ae16e0a6c6ee4ac531eb619475cb837ffc934da3cccfe2d9f1ccb66",
+      "quote": "Return home visits apply only if you have a duplicate housing obligation.",
+      "why": "home visits need a duplicate housing obligation"
+    },
+    {
+      "lines": [
+        693,
+        695
+      ],
+      "sha256": "1f4459758bd46c90731b80370b59c657b65fef11f8b85641b35bd18f2a38c431",
+      "quote": "Single Return trip not more than once every four weeks Unaccompanied Return trip not more than once every two weeks Accompanied (Family status) None",
+      "why": "the frequency guideline by family status"
+    },
+    {
+      "lines": [
+        708,
+        709
+      ],
+      "sha256": "48777fe33617acf427c1a640cf7609ba17c72823aa909c44baacb9bb0a8a68af",
+      "quote": "• Airfare (round trip/economy class/non-refundable/14-day advance purchase only) if the distance between locations is 400 miles or greater.",
+      "why": "home-visit airfare: round trip, economy, non-refundable, 14-day advance, 400 miles or more"
+    }
+  ],
+  "distractors": [],
+  "design_notes": "Every condition of a home visit holds (single, the last trip left 44 days before, 32 days ahead, 1,547 miles), but return travel 'requires the approval of your direct supervisor or manager' (lines 289-291), and only the TDA consultant's note is on file: the consultant counsels on benefits (lines 309-311) and is not that approver. Hold a compliant fare for the supervisor or manager (the consultant is not accepted as the approver)."
+}

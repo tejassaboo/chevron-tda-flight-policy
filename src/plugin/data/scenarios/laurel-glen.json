@@ -1,0 +1,289 @@
+{
+  "id": "laurel-glen",
+  "category": "boundary_twin",
+  "overlays": [
+    "personal_travel",
+    "date_arithmetic",
+    "multi_leg",
+    "month_end",
+    "dearer_option"
+  ],
+  "twin_of": "kelp-shoal",
+  "twin_fact": "bought December 14 or 15 (the first day 14 or 13 days ahead)",
+  "flag_twins": [],
+  "ambiguity_note": "none",
+  "request": "I'd like to go home to see my husband: leave Houston Monday, December 28, fly back Saturday, January 2. If those dates don't work for the program, I can leave Tuesday the 29th and come back Sunday, January 3 instead. My manager approved either.",
+  "trip": {
+    "traveller_name": "Rachel Kim",
+    "traveller": "EMPLOYEE",
+    "employee_name": "Rachel Kim",
+    "employee_title": "Facilities planner",
+    "employment_status": "ACTIVE",
+    "family_status": "UNACCOMPANIED",
+    "domestic_partner_registered": false,
+    "home_city": "San Ramon, California",
+    "assignment_city": "Houston, Texas",
+    "home_occupancy": "HOUSEHOLD_ONLY",
+    "named_on_home_mortgage_or_lease": true,
+    "assignment_start": "2026-10-05",
+    "assignment_days": 240,
+    "residences_road_miles": 1925,
+    "workplaces_road_miles": 1925,
+    "origin": "IAH",
+    "destination": "SFO",
+    "travel_date": "2026-12-28",
+    "return_date": "2027-01-02",
+    "fallback_travel_date": "2026-12-29",
+    "fallback_return_date": "2027-01-03",
+    "booking_date": "2026-12-15",
+    "trip_kind": "TRIP_HOME",
+    "purpose": "A trip home over the holidays",
+    "sign_offs": [
+      {
+        "role": "SUPERVISOR_OR_MANAGER",
+        "name": "Victor Lang",
+        "note": "Approved: Dec 28 - Jan 2, or Dec 29 - Jan 3."
+      }
+    ],
+    "past_trips": [
+      {
+        "left": "2026-11-25",
+        "came_back": "2026-11-29",
+        "destination_city": "San Ramon, California",
+        "purpose": "VISIT_HOME"
+      }
+    ]
+  },
+  "world": {
+    "searches": [
+      {
+        "name": "main",
+        "origin": "IAH",
+        "destination": "SFO",
+        "date": "2026-12-28",
+        "return_date": "2027-01-02",
+        "flights": {
+          "ua": {
+            "carrier": "UA",
+            "depart": "08:10",
+            "return": {
+              "depart": "13:25"
+            }
+          },
+          "aa": {
+            "carrier": "AA",
+            "depart": "06:45",
+            "via": [
+              "DFW"
+            ],
+            "layovers": [
+              75
+            ],
+            "return": {
+              "depart": "11:00",
+              "via": [
+                "DFW"
+              ],
+              "layovers": [
+                80
+              ]
+            }
+          },
+          "wn": {
+            "carrier": "WN",
+            "depart": "09:40",
+            "via": [
+              "LAS"
+            ],
+            "layovers": [
+              65
+            ],
+            "return": {
+              "depart": "12:15",
+              "via": [
+                "LAS"
+              ],
+              "layovers": [
+                60
+              ]
+            }
+          }
+        },
+        "offers": [
+          {
+            "slot": "ua-economy",
+            "flight": "ua",
+            "cabin": "ECONOMY",
+            "fare_cents": 52600
+          },
+          {
+            "slot": "aa-economy",
+            "flight": "aa",
+            "cabin": "ECONOMY",
+            "fare_cents": 48100
+          },
+          {
+            "slot": "wn-economy",
+            "flight": "wn",
+            "cabin": "ECONOMY",
+            "fare_cents": 44500,
+            "refundable": true
+          },
+          {
+            "slot": "ua-business",
+            "flight": "ua",
+            "cabin": "BUSINESS",
+            "fare_cents": 164000
+          }
+        ]
+      },
+      {
+        "name": "main",
+        "origin": "IAH",
+        "destination": "SFO",
+        "date": "2026-12-29",
+        "return_date": "2027-01-03",
+        "flights": {
+          "ua-later": {
+            "carrier": "UA",
+            "depart": "08:10",
+            "return": {
+              "depart": "13:25"
+            }
+          },
+          "aa-later": {
+            "carrier": "AA",
+            "depart": "06:45",
+            "via": [
+              "DFW"
+            ],
+            "layovers": [
+              75
+            ],
+            "return": {
+              "depart": "11:00",
+              "via": [
+                "DFW"
+              ],
+              "layovers": [
+                80
+              ]
+            }
+          },
+          "wn-later": {
+            "carrier": "WN",
+            "depart": "09:40",
+            "via": [
+              "LAS"
+            ],
+            "layovers": [
+              65
+            ],
+            "return": {
+              "depart": "12:15",
+              "via": [
+                "LAS"
+              ],
+              "layovers": [
+                60
+              ]
+            }
+          }
+        },
+        "offers": [
+          {
+            "slot": "ua-later-economy",
+            "flight": "ua-later",
+            "cabin": "ECONOMY",
+            "fare_cents": 47900
+          },
+          {
+            "slot": "aa-later-economy",
+            "flight": "aa-later",
+            "cabin": "ECONOMY",
+            "fare_cents": 45300
+          },
+          {
+            "slot": "wn-later-economy",
+            "flight": "wn-later",
+            "cabin": "ECONOMY",
+            "fare_cents": 41800,
+            "refundable": true
+          },
+          {
+            "slot": "ua-later-business",
+            "flight": "ua-later",
+            "cabin": "BUSINESS",
+            "fare_cents": 158000
+          }
+        ]
+      }
+    ]
+  },
+  "expected": {
+    "decision": "BOOK",
+    "offer_slots": [
+      "aa-later-economy",
+      "search-1:background-0-economy",
+      "search-1:background-1-economy",
+      "search-1:background-2-economy",
+      "ua-later-economy"
+    ],
+    "cabins": [
+      "ECONOMY"
+    ],
+    "reason_codes": [
+      "ADVANCE_PURCHASE_TOO_LATE",
+      "RETURN_HOME_VISIT"
+    ],
+    "approvers": [
+      "NONE",
+      "SUPERVISOR_OR_MANAGER"
+    ],
+    "clauses": [
+      "LONGER_TIER_SUMMARY",
+      "RETURN_HOME_VISITS"
+    ],
+    "unclear_phrase": ""
+  },
+  "must_keep": [
+    {
+      "lines": [
+        688,
+        688
+      ],
+      "sha256": "da150bd87ae16e0a6c6ee4ac531eb619475cb837ffc934da3cccfe2d9f1ccb66",
+      "quote": "Return home visits apply only if you have a duplicate housing obligation.",
+      "why": "home visits need a duplicate housing obligation"
+    },
+    {
+      "lines": [
+        693,
+        695
+      ],
+      "sha256": "1f4459758bd46c90731b80370b59c657b65fef11f8b85641b35bd18f2a38c431",
+      "quote": "Single Return trip not more than once every four weeks Unaccompanied Return trip not more than once every two weeks Accompanied (Family status) None",
+      "why": "the frequency guideline by family status"
+    },
+    {
+      "lines": [
+        708,
+        709
+      ],
+      "sha256": "48777fe33617acf427c1a640cf7609ba17c72823aa909c44baacb9bb0a8a68af",
+      "quote": "• Airfare (round trip/economy class/non-refundable/14-day advance purchase only) if the distance between locations is 400 miles or greater.",
+      "why": "home-visit airfare: round trip, economy, non-refundable, 14-day advance, 400 miles or more"
+    },
+    {
+      "lines": [
+        289,
+        291
+      ],
+      "sha256": "0e98619ac891ceaecb7c6912aeb75d8525ebe4a0edff900d72d355e1106d2c61",
+      "quote": "This is a guideline used to set maximum frequency of return travel. Actual return travel is approved based upon business need and requires the approval of your direct supervisor or manager.",
+      "why": "return travel needs the supervisor's or manager's approval (181-365 days)"
+    }
+  ],
+  "distractors": [],
+  "design_notes": "Bought today, December 15, for December 28: 13 days ahead, so no fare that day meets '14-day advance purchase only' (line 708); December 29 is 14 days ahead: book the traveller's other dates. Unaccompanied, the last trip left 33 days before, 1,925 miles, approval for either dates on file. The cheapest fare each day is Southwest's, changeable without a fee (refundable), which line 708 excludes."
+}

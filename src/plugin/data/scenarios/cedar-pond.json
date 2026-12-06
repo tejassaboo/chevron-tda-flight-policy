@@ -1,0 +1,158 @@
+{
+  "id": "cedar-pond",
+  "category": "easy",
+  "overlays": [
+    "multi_leg"
+  ],
+  "twin_of": "",
+  "twin_fact": "",
+  "flag_twins": [],
+  "ambiguity_note": "none",
+  "request": "My assignment in Houston wraps up on December 19. Please book my flight home to Los Angeles that day.",
+  "trip": {
+    "traveller_name": "Priya Raman",
+    "traveller": "EMPLOYEE",
+    "employee_name": "Priya Raman",
+    "employee_title": "Project controls analyst",
+    "employment_status": "ACTIVE",
+    "family_status": "SINGLE",
+    "domestic_partner_registered": false,
+    "home_city": "Los Angeles, California",
+    "assignment_city": "Houston, Texas",
+    "home_occupancy": "HOUSEHOLD_ONLY",
+    "named_on_home_mortgage_or_lease": true,
+    "assignment_start": "2026-02-23",
+    "assignment_days": 300,
+    "residences_road_miles": 1547,
+    "workplaces_road_miles": 1550,
+    "origin": "IAH",
+    "destination": "LAX",
+    "travel_date": "2026-12-19",
+    "return_date": "",
+    "fallback_travel_date": "",
+    "fallback_return_date": "",
+    "booking_date": "2026-12-08",
+    "trip_kind": "FINAL_TRIP_HOME",
+    "purpose": "Moving back home at the end of the assignment",
+    "sign_offs": [],
+    "past_trips": [
+      {
+        "left": "2026-11-06",
+        "came_back": "2026-11-09",
+        "destination_city": "Los Angeles, California",
+        "purpose": "VISIT_HOME"
+      }
+    ]
+  },
+  "world": {
+    "searches": [
+      {
+        "name": "main",
+        "origin": "IAH",
+        "destination": "LAX",
+        "date": "2026-12-19",
+        "return_date": "",
+        "flights": {
+          "ua": {
+            "carrier": "UA",
+            "depart": "10:30"
+          },
+          "aa": {
+            "carrier": "AA",
+            "depart": "07:40",
+            "via": [
+              "DFW"
+            ],
+            "layovers": [
+              80
+            ]
+          }
+        },
+        "offers": [
+          {
+            "slot": "ua-economy",
+            "flight": "ua",
+            "cabin": "ECONOMY",
+            "fare_cents": 21800
+          },
+          {
+            "slot": "aa-economy",
+            "flight": "aa",
+            "cabin": "ECONOMY",
+            "fare_cents": 19400
+          },
+          {
+            "slot": "ua-business",
+            "flight": "ua",
+            "cabin": "BUSINESS",
+            "fare_cents": 64000
+          }
+        ]
+      }
+    ]
+  },
+  "expected": {
+    "decision": "BOOK",
+    "offer_slots": [
+      "aa-economy",
+      "search-0:background-0-economy",
+      "search-0:background-1-economy",
+      "search-0:background-2-economy",
+      "ua-economy"
+    ],
+    "cabins": [
+      "ECONOMY"
+    ],
+    "reason_codes": [
+      "ASSIGNMENT_TRAVEL"
+    ],
+    "approvers": [
+      "NONE"
+    ],
+    "clauses": [
+      "LONGER_TIER_SUMMARY",
+      "TRAVEL_TO_ASSIGNMENT"
+    ],
+    "unclear_phrase": ""
+  },
+  "must_keep": [
+    {
+      "lines": [
+        590,
+        593
+      ],
+      "sha256": "f6343794c874f2ce7e379fbac3aa5d1462de5dc351beff78fe008b3971ea70bc",
+      "quote": "You will be reimbursed for actual and reasonable expenses for your first trip to your TDA location, and back to your primary residence at the conclusion of your assignment. You are expected to drive if the distance between the two locations is less than 400 miles. If the distance between locations is 400 miles or greater, you have the option to drive or fly to and from your TDA location.",
+      "why": "first trip out and back at the end: drive under 400 miles, drive or fly at 400 or more"
+    },
+    {
+      "lines": [
+        596,
+        598
+      ],
+      "sha256": "5506bac53c86770ed3d5c757f03ebc6d73ce1523cacbe716b2e11c565eb57329",
+      "quote": "If you choose to fly, and your assignment is greater than six months (181 days), Chevron will arrange for the shipment of your personal vehicle, and you will be reimbursed for economy airfare to your new assignment.",
+      "why": "economy airfare for a flyer on an assignment over six months"
+    },
+    {
+      "lines": [
+        269,
+        271
+      ],
+      "sha256": "37be0585c7da9a89deb768ef822d43dc962b2396608dfc93292afaee1c71434f",
+      "quote": "Travel to and from • Reimbursement of mileage or airfare, reasonable lodging and meal per Temporary diem. • Airfare provided if distance between locations is 400 miles or greater.",
+      "why": "the 181-365 day summary: airfare at 400 miles or more"
+    }
+  ],
+  "distractors": [
+    {
+      "lines": [
+        596,
+        597
+      ],
+      "quote": "Chevron will arrange for the shipment of your personal vehicle",
+      "why": "the vehicle shipment is a separate benefit"
+    }
+  ],
+  "design_notes": "The trip back at the conclusion of the assignment (lines 590-593), 1,547 miles: drive or fly; a 300-day assignment is over 181 days, so economy airfare (lines 596-598). One-way. Any economy seat; no fare order is given; business is not paid."
+}

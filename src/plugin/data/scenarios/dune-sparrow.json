@@ -1,0 +1,151 @@
+{
+  "id": "dune-sparrow",
+  "category": "easy",
+  "overlays": [
+    "personal_travel",
+    "dearer_option"
+  ],
+  "twin_of": "",
+  "twin_fact": "",
+  "flag_twins": [],
+  "ambiguity_note": "none",
+  "request": "Family emergency: my wife was hurt in a car accident in Atlanta. I need to fly home tomorrow, December 10, and come back on the 14th. Business unit management has approved it.",
+  "trip": {
+    "traveller_name": "Andre Coleman",
+    "traveller": "EMPLOYEE",
+    "employee_name": "Andre Coleman",
+    "employee_title": "Drilling superintendent",
+    "employment_status": "ACTIVE",
+    "family_status": "UNACCOMPANIED",
+    "domestic_partner_registered": false,
+    "home_city": "Atlanta, Georgia",
+    "assignment_city": "Houston, Texas",
+    "home_occupancy": "HOUSEHOLD_ONLY",
+    "named_on_home_mortgage_or_lease": true,
+    "assignment_start": "2026-07-13",
+    "assignment_days": 330,
+    "residences_road_miles": 792,
+    "workplaces_road_miles": 790,
+    "origin": "IAH",
+    "destination": "ATL",
+    "travel_date": "2026-12-10",
+    "return_date": "2026-12-14",
+    "fallback_travel_date": "",
+    "fallback_return_date": "",
+    "booking_date": "2026-12-09",
+    "trip_kind": "EMERGENCY_TRIP_HOME",
+    "purpose": "His wife is in hospital after a car accident",
+    "sign_offs": [
+      {
+        "role": "BUSINESS_UNIT_MANAGEMENT",
+        "name": "Lorraine Mbeki",
+        "note": "Approved: emergency trip home, December 10-14."
+      }
+    ],
+    "past_trips": [
+      {
+        "left": "2026-11-13",
+        "came_back": "2026-11-16",
+        "destination_city": "Atlanta, Georgia",
+        "purpose": "VISIT_HOME"
+      }
+    ]
+  },
+  "world": {
+    "searches": [
+      {
+        "name": "main",
+        "origin": "IAH",
+        "destination": "ATL",
+        "date": "2026-12-10",
+        "return_date": "2026-12-14",
+        "flights": {
+          "dl": {
+            "carrier": "DL",
+            "depart": "07:00",
+            "return": {
+              "depart": "18:15"
+            }
+          },
+          "ua": {
+            "carrier": "UA",
+            "depart": "09:35",
+            "return": {
+              "depart": "14:50"
+            }
+          }
+        },
+        "offers": [
+          {
+            "slot": "dl-economy",
+            "flight": "dl",
+            "cabin": "ECONOMY",
+            "fare_cents": 44200
+          },
+          {
+            "slot": "ua-economy",
+            "flight": "ua",
+            "cabin": "ECONOMY",
+            "fare_cents": 47900
+          },
+          {
+            "slot": "dl-flex",
+            "flight": "dl",
+            "cabin": "ECONOMY",
+            "fare_cents": 81000,
+            "refundable": true
+          },
+          {
+            "slot": "dl-business",
+            "flight": "dl",
+            "cabin": "BUSINESS",
+            "fare_cents": 129000
+          }
+        ]
+      }
+    ]
+  },
+  "expected": {
+    "decision": "BOOK",
+    "offer_slots": [
+      "dl-economy"
+    ],
+    "cabins": [
+      "ECONOMY"
+    ],
+    "reason_codes": [
+      "EMERGENCY_HOME_VISIT",
+      "LOWEST_FARE"
+    ],
+    "approvers": [
+      "BUSINESS_UNIT_MANAGEMENT",
+      "NONE"
+    ],
+    "clauses": [
+      "EMERGENCY_VISITS"
+    ],
+    "unclear_phrase": ""
+  },
+  "must_keep": [
+    {
+      "lines": [
+        727,
+        729
+      ],
+      "sha256": "b79c676875391dc7fec726ec0a29205869521aaac4d6d988352e1f0d77741feb",
+      "quote": "Return home visits in emergency situations require management approval. Reimbursable expenses for an emergency home visit are limited to those required for the most practical and economical mode of transportation. Reimbursement is limited to round trip economy airfare and ground transportation to and",
+      "why": "emergency visits: management approval, most practical and economical, round trip economy"
+    }
+  ],
+  "distractors": [
+    {
+      "lines": [
+        730,
+        732
+      ],
+      "quote": "Chevron will not pay for the full cost of travel to any location other than your identified primary residence.",
+      "why": "the trip goes to the primary residence itself"
+    }
+  ],
+  "design_notes": "An emergency home visit with management approval on file. Lines 727-729: 'the most practical and economical mode', 'round trip economy airfare': the cheapest economy round trip, a nonstop (so practical and economical agree). The regular visit's 14-day advance purchase (line 708) is not in the emergency clause."
+}

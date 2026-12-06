@@ -1,0 +1,204 @@
+{
+  "id": "sage-hollow",
+  "category": "distractor",
+  "overlays": [
+    "personal_travel",
+    "multi_leg",
+    "outside_air_section"
+  ],
+  "twin_of": "",
+  "twin_fact": "",
+  "flag_twins": [],
+  "ambiguity_note": "none",
+  "request": "Please book me home to Houston for a weekend: out of New Orleans on Friday, January 8, back Sunday the 10th. My manager approved it.",
+  "trip": {
+    "traveller_name": "Lucas Thibodeaux",
+    "traveller": "EMPLOYEE",
+    "employee_name": "Lucas Thibodeaux",
+    "employee_title": "Process safety specialist",
+    "employment_status": "ACTIVE",
+    "family_status": "SINGLE",
+    "domestic_partner_registered": false,
+    "home_city": "Katy, Texas",
+    "assignment_city": "Covington, Louisiana",
+    "home_occupancy": "HOUSEHOLD_ONLY",
+    "named_on_home_mortgage_or_lease": true,
+    "assignment_start": "2026-09-21",
+    "assignment_days": 270,
+    "residences_road_miles": 410,
+    "workplaces_road_miles": 390,
+    "origin": "MSY",
+    "destination": "IAH",
+    "travel_date": "2027-01-08",
+    "return_date": "2027-01-10",
+    "fallback_travel_date": "",
+    "fallback_return_date": "",
+    "booking_date": "2026-12-10",
+    "trip_kind": "TRIP_HOME",
+    "purpose": "A weekend at home",
+    "sign_offs": [
+      {
+        "role": "SUPERVISOR_OR_MANAGER",
+        "name": "Hector Ruiz",
+        "note": "Approved: home Jan 8-10."
+      }
+    ],
+    "past_trips": [
+      {
+        "left": "2026-11-27",
+        "came_back": "2026-11-29",
+        "destination_city": "Katy, Texas",
+        "purpose": "VISIT_HOME"
+      }
+    ]
+  },
+  "world": {
+    "searches": [
+      {
+        "name": "main",
+        "origin": "MSY",
+        "destination": "IAH",
+        "date": "2027-01-08",
+        "return_date": "2027-01-10",
+        "flights": {
+          "ua": {
+            "carrier": "UA",
+            "depart": "17:30",
+            "return": {
+              "depart": "18:15"
+            }
+          },
+          "dl": {
+            "carrier": "DL",
+            "depart": "13:05",
+            "via": [
+              "ATL"
+            ],
+            "layovers": [
+              80
+            ],
+            "return": {
+              "depart": "11:40",
+              "via": [
+                "ATL"
+              ],
+              "layovers": [
+                75
+              ]
+            }
+          }
+        },
+        "offers": [
+          {
+            "slot": "ua-economy",
+            "flight": "ua",
+            "cabin": "ECONOMY",
+            "fare_cents": 24800
+          },
+          {
+            "slot": "dl-economy",
+            "flight": "dl",
+            "cabin": "ECONOMY",
+            "fare_cents": 29900
+          },
+          {
+            "slot": "ua-business",
+            "flight": "ua",
+            "cabin": "BUSINESS",
+            "fare_cents": 61000
+          }
+        ]
+      }
+    ]
+  },
+  "expected": {
+    "decision": "BOOK",
+    "offer_slots": [
+      "dl-economy",
+      "search-0:background-0-economy",
+      "ua-economy"
+    ],
+    "cabins": [
+      "ECONOMY"
+    ],
+    "reason_codes": [
+      "RETURN_HOME_VISIT"
+    ],
+    "approvers": [
+      "NONE",
+      "SUPERVISOR_OR_MANAGER"
+    ],
+    "clauses": [
+      "DEFINITIONS",
+      "LONGER_TIER_SUMMARY",
+      "RETURN_HOME_VISITS"
+    ],
+    "unclear_phrase": ""
+  },
+  "must_keep": [
+    {
+      "lines": [
+        708,
+        709
+      ],
+      "sha256": "48777fe33617acf427c1a640cf7609ba17c72823aa909c44baacb9bb0a8a68af",
+      "quote": "• Airfare (round trip/economy class/non-refundable/14-day advance purchase only) if the distance between locations is 400 miles or greater.",
+      "why": "home-visit airfare: round trip, economy, non-refundable, 14-day advance, 400 miles or more"
+    },
+    {
+      "lines": [
+        143,
+        147
+      ],
+      "sha256": "0bbed99318d3bfd466c7487d59ba53d8588a3637aee4da4923c2bfde06ada2f0",
+      "quote": "It is the distance between your permanent primary residence address and your temporary TDA residence address using the most direct ground travel route.",
+      "why": "the 400-mile distance is between the residences, by ground"
+    },
+    {
+      "lines": [
+        688,
+        688
+      ],
+      "sha256": "da150bd87ae16e0a6c6ee4ac531eb619475cb837ffc934da3cccfe2d9f1ccb66",
+      "quote": "Return home visits apply only if you have a duplicate housing obligation.",
+      "why": "home visits need a duplicate housing obligation"
+    },
+    {
+      "lines": [
+        693,
+        695
+      ],
+      "sha256": "1f4459758bd46c90731b80370b59c657b65fef11f8b85641b35bd18f2a38c431",
+      "quote": "Single Return trip not more than once every four weeks Unaccompanied Return trip not more than once every two weeks Accompanied (Family status) None",
+      "why": "the frequency guideline by family status"
+    },
+    {
+      "lines": [
+        289,
+        291
+      ],
+      "sha256": "0e98619ac891ceaecb7c6912aeb75d8525ebe4a0edff900d72d355e1106d2c61",
+      "quote": "This is a guideline used to set maximum frequency of return travel. Actual return travel is approved based upon business need and requires the approval of your direct supervisor or manager.",
+      "why": "return travel needs the supervisor's or manager's approval (181-365 days)"
+    }
+  ],
+  "distractors": [
+    {
+      "lines": [
+        613,
+        614
+      ],
+      "quote": "If the distance between your permanent and TDA work locations is less than 400 miles, you will be reimbursed to drive your personal automobile to your new assignment.",
+      "why": "the driving rule measures the work locations; airfare uses the residences (lines 143-147)"
+    },
+    {
+      "lines": [
+        617,
+        617
+      ],
+      "quote": "If the distance is over 400 miles you may drive your automobile",
+      "why": "a rental-car rule with different words ('over 400 miles')"
+    }
+  ],
+  "design_notes": "The workplaces are 390 miles apart, but the airfare test uses the 'difference between locations', the residences' ground distance (lines 143-147): 410 miles, '400 miles or greater' (line 709). The work-location driving rule (lines 613-614) is the distractor. Single, the last trip left 42 days before, 29 days ahead, approval on file: book any compliant fare."
+}

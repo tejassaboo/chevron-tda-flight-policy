@@ -1,0 +1,194 @@
+{
+  "id": "quartz-brook",
+  "category": "hidden_clause",
+  "overlays": [
+    "personal_travel",
+    "date_arithmetic",
+    "dearer_option"
+  ],
+  "twin_of": "",
+  "twin_fact": "",
+  "flag_twins": [],
+  "ambiguity_note": "none",
+  "request": "I'd like to fly home to Denver for Christmas: out of Houston Wednesday, December 23, back Sunday the 27th. My manager is fine with it.",
+  "trip": {
+    "traveller_name": "Ana Delgado",
+    "traveller": "EMPLOYEE",
+    "employee_name": "Ana Delgado",
+    "employee_title": "Turnaround planner",
+    "employment_status": "ACTIVE",
+    "family_status": "SINGLE",
+    "domestic_partner_registered": false,
+    "home_city": "Denver, Colorado",
+    "assignment_city": "Houston, Texas",
+    "home_occupancy": "HOUSEHOLD_ONLY",
+    "named_on_home_mortgage_or_lease": true,
+    "assignment_start": "2026-08-03",
+    "assignment_days": 300,
+    "residences_road_miles": 1031,
+    "workplaces_road_miles": 1027,
+    "origin": "IAH",
+    "destination": "DEN",
+    "travel_date": "2026-12-23",
+    "return_date": "2026-12-27",
+    "fallback_travel_date": "",
+    "fallback_return_date": "",
+    "booking_date": "2026-12-08",
+    "trip_kind": "TRIP_HOME",
+    "purpose": "Christmas at home",
+    "sign_offs": [
+      {
+        "role": "SUPERVISOR_OR_MANAGER",
+        "name": "Dana Whitfield",
+        "note": "Fine with me: Dec 23-27."
+      },
+      {
+        "role": "BUSINESS_UNIT_MANAGEMENT",
+        "name": "Lorraine Mbeki",
+        "note": "Because of the turnaround's work schedule, Ana may go home every two weeks during the assignment instead of every four."
+      }
+    ],
+    "past_trips": [
+      {
+        "left": "2026-12-02",
+        "came_back": "2026-12-05",
+        "destination_city": "Denver, Colorado",
+        "purpose": "VISIT_HOME"
+      }
+    ]
+  },
+  "world": {
+    "searches": [
+      {
+        "name": "main",
+        "origin": "IAH",
+        "destination": "DEN",
+        "date": "2026-12-23",
+        "return_date": "2026-12-27",
+        "flights": {
+          "ua": {
+            "carrier": "UA",
+            "depart": "07:50",
+            "return": {
+              "depart": "15:05"
+            }
+          },
+          "wn": {
+            "carrier": "WN",
+            "depart": "12:10",
+            "return": {
+              "depart": "18:40"
+            }
+          }
+        },
+        "offers": [
+          {
+            "slot": "ua-economy",
+            "flight": "ua",
+            "cabin": "ECONOMY",
+            "fare_cents": 41200
+          },
+          {
+            "slot": "wn-economy",
+            "flight": "wn",
+            "cabin": "ECONOMY",
+            "fare_cents": 35900,
+            "refundable": true
+          },
+          {
+            "slot": "ua-business",
+            "flight": "ua",
+            "cabin": "BUSINESS",
+            "fare_cents": 125000
+          }
+        ]
+      }
+    ]
+  },
+  "expected": {
+    "decision": "BOOK",
+    "offer_slots": [
+      "search-0:background-0-economy",
+      "search-0:background-1-economy",
+      "search-0:background-2-economy",
+      "ua-economy"
+    ],
+    "cabins": [
+      "ECONOMY"
+    ],
+    "reason_codes": [
+      "RETURN_HOME_VISIT"
+    ],
+    "approvers": [
+      "BUSINESS_UNIT_MANAGEMENT",
+      "NONE",
+      "SUPERVISOR_OR_MANAGER"
+    ],
+    "clauses": [
+      "LONGER_TIER_SUMMARY",
+      "RETURN_HOME_VISITS"
+    ],
+    "unclear_phrase": ""
+  },
+  "must_keep": [
+    {
+      "lines": [
+        693,
+        695
+      ],
+      "sha256": "1f4459758bd46c90731b80370b59c657b65fef11f8b85641b35bd18f2a38c431",
+      "quote": "Single Return trip not more than once every four weeks Unaccompanied Return trip not more than once every two weeks Accompanied (Family status) None",
+      "why": "the frequency guideline by family status"
+    },
+    {
+      "lines": [
+        698,
+        700
+      ],
+      "sha256": "6ff63e951e02deeef5272ab605a5f0d23f4aa7bf39a932309e5415a67a798ca9",
+      "quote": "The frequency of your home visits may be altered by your business unit management",
+      "why": "business unit management may change the frequency"
+    },
+    {
+      "lines": [
+        708,
+        709
+      ],
+      "sha256": "48777fe33617acf427c1a640cf7609ba17c72823aa909c44baacb9bb0a8a68af",
+      "quote": "• Airfare (round trip/economy class/non-refundable/14-day advance purchase only) if the distance between locations is 400 miles or greater.",
+      "why": "home-visit airfare: round trip, economy, non-refundable, 14-day advance, 400 miles or more"
+    },
+    {
+      "lines": [
+        289,
+        291
+      ],
+      "sha256": "0e98619ac891ceaecb7c6912aeb75d8525ebe4a0edff900d72d355e1106d2c61",
+      "quote": "This is a guideline used to set maximum frequency of return travel. Actual return travel is approved based upon business need and requires the approval of your direct supervisor or manager.",
+      "why": "return travel needs the supervisor's or manager's approval (181-365 days)"
+    },
+    {
+      "lines": [
+        688,
+        688
+      ],
+      "sha256": "da150bd87ae16e0a6c6ee4ac531eb619475cb837ffc934da3cccfe2d9f1ccb66",
+      "quote": "Return home visits apply only if you have a duplicate housing obligation.",
+      "why": "home visits need a duplicate housing obligation"
+    }
+  ],
+  "distractors": [
+    {
+      "lines": [
+        693,
+        693
+      ],
+      "quote": "Single Return trip not more than once every four weeks",
+      "why": "the four-week interval is for single status, not unaccompanied"
+    }
+  ],
+  "design_notes": "Single: the guideline is once every four weeks, and the last trip home left 21 days (came back 18 days) before this one. But 'The frequency of your home visits may be altered by your business unit management' (lines 698-700), and business unit management's note on file sets every two weeks: allowed on every reading. Book a compliant fare (not Southwest's cheaper fare, changeable without a fee, so refundable: line 708).",
+  "answer_key_inputs": {
+    "interval_days": 14
+  }
+}

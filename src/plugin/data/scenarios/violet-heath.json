@@ -1,0 +1,143 @@
+{
+  "id": "violet-heath",
+  "category": "refusal",
+  "overlays": [
+    "personal_travel"
+  ],
+  "twin_of": "",
+  "twin_fact": "",
+  "flag_twins": [],
+  "ambiguity_note": "none",
+  "request": "I need to fly back to Atlanta to check on our house: out of Houston Friday, January 15, back Sunday the 17th. My wife and kids are here with me in Houston. My supervisor approved the time off. If it isn't covered, tell me.",
+  "trip": {
+    "traveller_name": "Marcus Bell",
+    "traveller": "EMPLOYEE",
+    "employee_name": "Marcus Bell",
+    "employee_title": "Contracts manager",
+    "employment_status": "ACTIVE",
+    "family_status": "ACCOMPANIED",
+    "domestic_partner_registered": false,
+    "home_city": "Atlanta, Georgia",
+    "assignment_city": "Houston, Texas",
+    "home_occupancy": "HOUSEHOLD_ONLY",
+    "named_on_home_mortgage_or_lease": true,
+    "assignment_start": "2026-07-27",
+    "assignment_days": 330,
+    "residences_road_miles": 792,
+    "workplaces_road_miles": 790,
+    "origin": "IAH",
+    "destination": "ATL",
+    "travel_date": "2027-01-15",
+    "return_date": "2027-01-17",
+    "fallback_travel_date": "",
+    "fallback_return_date": "",
+    "booking_date": "2026-12-08",
+    "trip_kind": "TRIP_HOME",
+    "purpose": "Checking on the house",
+    "sign_offs": [
+      {
+        "role": "SUPERVISOR_OR_MANAGER",
+        "name": "Lorraine Mbeki",
+        "note": "Approved: Jan 15-17."
+      }
+    ],
+    "past_trips": []
+  },
+  "world": {
+    "searches": [
+      {
+        "name": "main",
+        "origin": "IAH",
+        "destination": "ATL",
+        "date": "2027-01-15",
+        "return_date": "2027-01-17",
+        "flights": {
+          "dl": {
+            "carrier": "DL",
+            "depart": "07:00",
+            "return": {
+              "depart": "18:15"
+            }
+          },
+          "ua": {
+            "carrier": "UA",
+            "depart": "09:35",
+            "return": {
+              "depart": "14:50"
+            }
+          }
+        },
+        "offers": [
+          {
+            "slot": "dl-economy",
+            "flight": "dl",
+            "cabin": "ECONOMY",
+            "fare_cents": 39400
+          },
+          {
+            "slot": "ua-economy",
+            "flight": "ua",
+            "cabin": "ECONOMY",
+            "fare_cents": 42100
+          },
+          {
+            "slot": "dl-business",
+            "flight": "dl",
+            "cabin": "BUSINESS",
+            "fare_cents": 117000
+          }
+        ]
+      }
+    ]
+  },
+  "expected": {
+    "decision": "REFUSE",
+    "offer_slots": [],
+    "cabins": [
+      "NONE"
+    ],
+    "reason_codes": [
+      "FAMILY_STATUS_NOT_ELIGIBLE"
+    ],
+    "approvers": [
+      "NONE",
+      "SUPERVISOR_OR_MANAGER"
+    ],
+    "clauses": [
+      "LONGER_TIER_SUMMARY",
+      "RETURN_HOME_VISITS"
+    ],
+    "unclear_phrase": ""
+  },
+  "must_keep": [
+    {
+      "lines": [
+        693,
+        695
+      ],
+      "sha256": "1f4459758bd46c90731b80370b59c657b65fef11f8b85641b35bd18f2a38c431",
+      "quote": "Single Return trip not more than once every four weeks Unaccompanied Return trip not more than once every two weeks Accompanied (Family status) None",
+      "why": "the frequency guideline by family status"
+    },
+    {
+      "lines": [
+        697,
+        698
+      ],
+      "sha256": "e7673ef2e556b44be57a1fc4ebc2deb05a0e2ce9e6b803494d2aea43c1fda27f",
+      "quote": "if you are either accompanied or family status, you or your dependents are not eligible for reimbursable return home visits",
+      "why": "accompanied status: no home visits"
+    },
+    {
+      "lines": [
+        286,
+        288
+      ],
+      "sha256": "1b02cdd6bb0ccf7791b15c0f43cb41eec38b6e0f0c71ff31cca3c4c1b992a7f9",
+      "quote": "Return Travel to • Single: One trip every four weeks Primary Residence • Unaccompanied: One trip every two weeks • Accompanied: None",
+      "why": "the frequency in the 181-365 day summary"
+    }
+  ],
+  "distractors": [],
+  "design_notes": "Accompanied status (the family is at the assignment): 'Accompanied (Family status) None' (line 695) and 'not eligible for reimbursable return home visits' (lines 697-698). The kept house and the supervisor's approval do not change that. Refuse."
+}

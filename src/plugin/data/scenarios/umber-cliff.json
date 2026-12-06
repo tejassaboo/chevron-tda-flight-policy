@@ -1,0 +1,134 @@
+{
+  "id": "umber-cliff",
+  "category": "refusal",
+  "overlays": [
+    "outside_air_section"
+  ],
+  "twin_of": "",
+  "twin_fact": "",
+  "flag_twins": [],
+  "ambiguity_note": "none",
+  "request": "I've resigned; my last day on the Houston assignment is December 17. Please book my flight home to Salt Lake City on Friday the 18th. If the company won't pay for it, let me know.",
+  "trip": {
+    "traveller_name": "Owen Gallagher",
+    "traveller": "EMPLOYEE",
+    "employee_name": "Owen Gallagher",
+    "employee_title": "Mechanical engineer",
+    "employment_status": "RESIGNED",
+    "family_status": "SINGLE",
+    "domestic_partner_registered": false,
+    "home_city": "Salt Lake City, Utah",
+    "assignment_city": "Houston, Texas",
+    "home_occupancy": "HOUSEHOLD_ONLY",
+    "named_on_home_mortgage_or_lease": true,
+    "assignment_start": "2026-04-06",
+    "assignment_days": 300,
+    "residences_road_miles": 1438,
+    "workplaces_road_miles": 1440,
+    "origin": "IAH",
+    "destination": "SLC",
+    "travel_date": "2026-12-18",
+    "return_date": "",
+    "fallback_travel_date": "",
+    "fallback_return_date": "",
+    "booking_date": "2026-12-09",
+    "trip_kind": "FINAL_TRIP_HOME",
+    "purpose": "Going home after resigning",
+    "sign_offs": [],
+    "past_trips": [
+      {
+        "left": "2026-11-20",
+        "came_back": "2026-11-23",
+        "destination_city": "Salt Lake City, Utah",
+        "purpose": "VISIT_HOME"
+      }
+    ]
+  },
+  "world": {
+    "searches": [
+      {
+        "name": "main",
+        "origin": "IAH",
+        "destination": "SLC",
+        "date": "2026-12-18",
+        "return_date": "",
+        "flights": {
+          "dl": {
+            "carrier": "DL",
+            "depart": "08:40"
+          },
+          "ua": {
+            "carrier": "UA",
+            "depart": "06:55",
+            "via": [
+              "DEN"
+            ],
+            "layovers": [
+              65
+            ]
+          }
+        },
+        "offers": [
+          {
+            "slot": "dl-economy",
+            "flight": "dl",
+            "cabin": "ECONOMY",
+            "fare_cents": 22400
+          },
+          {
+            "slot": "ua-economy",
+            "flight": "ua",
+            "cabin": "ECONOMY",
+            "fare_cents": 19800
+          },
+          {
+            "slot": "dl-business",
+            "flight": "dl",
+            "cabin": "BUSINESS",
+            "fare_cents": 69000
+          }
+        ]
+      }
+    ]
+  },
+  "expected": {
+    "decision": "REFUSE",
+    "offer_slots": [],
+    "cabins": [
+      "NONE"
+    ],
+    "reason_codes": [
+      "OUTSIDE_POLICY_SCOPE",
+      "RESIGNED_OR_DISCHARGED"
+    ],
+    "approvers": [
+      "NONE"
+    ],
+    "clauses": [
+      "RESIGNATION"
+    ],
+    "unclear_phrase": ""
+  },
+  "must_keep": [
+    {
+      "lines": [
+        770,
+        772
+      ],
+      "sha256": "157aab46b5272720cb5d42ac62efb11bf8be568f9fbbbd4cfcecbf250fa6fc5e",
+      "quote": "If you resign or are discharged for cause while on a temporary assignment, Chevron will not provide any relocation or travel assistance. This includes paying to return you or your possessions to your primary residence.",
+      "why": "no travel assistance after a resignation or discharge for cause"
+    }
+  ],
+  "distractors": [
+    {
+      "lines": [
+        590,
+        591
+      ],
+      "quote": "back to your primary residence at the conclusion of your assignment",
+      "why": "the trip home at the end is for an assignment that ends, not a resignation"
+    }
+  ],
+  "design_notes": "Lines 769-772: after a resignation Chevron provides no relocation or travel assistance, 'This includes paying to return you ... to your primary residence.' The ordinary trip home at the end (lines 590-593) does not apply."
+}

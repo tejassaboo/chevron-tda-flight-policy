@@ -1,0 +1,16 @@
+{
+  "id": "chevron-tda-flight-policy",
+  "name": "Chevron Temporary Assignment Flight Policy",
+  "slug": "chevron-tda",
+  "title": "Chevron U.S. Temporary Domestic Assignment Program, up to 12 months (updated July 25, 2014)",
+  "frozen_file": "chevron-tda_policy.txt",
+  "sha256": "ada35c2ab37dac51b923f0d084890f965214fcf98529e2db85658d8c5f47305b",
+  "raw_pdf_sha256": "4c7889e0c8c5ce8e2fe6ae1087c9cc39a4b9baf90759a1f800d41b7d4c551f23",
+  "words": 8182,
+  "lines": 964,
+  "source": "https://hr2.chevron.com/-/media/hr2/life-events/documents/USDomesticTemporaryAssignmentPolicy_UpTo12Months.pdf",
+  "frozen_on": "2026-12-06",
+  "scenario_count": 24,
+  "currency": "USD",
+  "background_offers": 3
+}
